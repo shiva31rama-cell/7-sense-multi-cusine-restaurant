@@ -1,6 +1,6 @@
 window.RESTAURANT_MENU = [
 {id:'salads',en:'Salads',te:'సలాడ్స్',items:[
-['Fresh Garden Salad','ఫ్రెష్ గార్డెన్ సలాడ్','120','veg'],['Russian Salad','రష్యన్ సలాడ్','220','veg'],['Kimchi Salad','కిమ్చి సలాడ్','130','veg'],['Hawaiian (Veg / Non-Veg)','హవాయిన్ (వెజ్ / నాన్ వెజ్)','140 / 240','both']]},
+['Fresh Garden Salad','ఫ్రెష్ గార్డెన్ సలాడ్','120','veg'],['Russian Salad','రష్యన్ సలాడ్','220','veg'],['Kimchi Salad','కిమ్చి సలాడ్','130','veg'],['Hawain (Veg / Non-Veg)','హవాయిన్ (వెజ్ / నాన్ వెజ్)','140 / 240','both']]},
 {id:'soups',en:'Soups',te:'సూప్స్',items:[
 ['Lemon Coriander Soup (Veg / Non-Veg)','లెమన్ కొరియాండర్ సూప్ (వెజ్ / నాన్ వెజ్)','160 / 180','both'],['Cream of Mushroom Soup','క్రీమ్ ఆఫ్ మష్రూమ్ సూప్','180','veg'],['Mutton Bone Soup','మటన్ బోన్ సూప్','210','nonveg'],['Sweet Corn Soup (Veg / Non-Veg)','స్వీట్ కార్న్ సూప్ (వెజ్ / నాన్ వెజ్)','165 / 185','both'],['Hot & Sour Soup (Veg / Non-Veg)','హాట్ & సవర్ సూప్ (వెజ్ / నాన్ వెజ్)','165 / 185','both'],['Manchow Soup (Veg / Non-Veg)','మంచో సూప్ (వెజ్ / నాన్ వెజ్)','160 / 180','both'],['Cream of Tomato Soup','క్రీమ్ ఆఫ్ టమాటో సూప్','170','veg'],['Dragon Soup (Veg / Non-Veg)','డ్రాగన్ సూప్ (వెజ్ / నాన్ వెజ్)','160 / 180','both','spicy'],['Lung Fung Soup (Only Non-Veg)','లంగ్ ఫంగ్ సూప్ (నాన్ వెజ్)','229','nonveg']]},
 {id:'continental-veg',en:'Continental Appetizers (Veg)',te:'కాంటినెంటల్ అప్పెటైజర్స్ (వెజ్)',items:[
