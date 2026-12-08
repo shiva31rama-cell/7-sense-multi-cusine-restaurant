@@ -34,7 +34,7 @@ renderSpecials();renderMenu();
 }
 $('languageToggle').addEventListener('click',()=>{lang=lang==='en'?'te':'en';applyLanguage();});
 $('searchInput').addEventListener('input',renderMenu);$('clearSearch').addEventListener('click',()=>{$('searchInput').value='';renderMenu();$('searchInput').focus();});
-$('filters').addEventListener('click',()=>{});
+
 document.querySelector('.filters').addEventListener('click',e=>{let b=e.target.closest('[data-filter]');if(!b)return;filter=b.dataset.filter;document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('chosen',x===b));renderMenu();});
 $('catRail').addEventListener('click',e=>{let b=e.target.closest('[data-cat]');if(!b)return;category=b.dataset.cat;renderMenu();if(category!=='all'){let target=$('cat-'+category);if(target)target.scrollIntoView({behavior:'smooth',block:'start'});}});
 $('resetFilters').addEventListener('click',()=>{filter='all';category='all';$('searchInput').value='';document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('chosen',x.dataset.filter==='all'));renderMenu();});
