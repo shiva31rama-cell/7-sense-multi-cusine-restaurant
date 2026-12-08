@@ -2,51 +2,58 @@
 
 Static, mobile-first English/Telugu digital menu for 7 Senses Multi Cuisine Restaurant, Bhimavaram.
 
-## Run
-Open `index.html` directly in a browser, or run:
-```bash
-python -m http.server 8000
+## Pages
+
+- `index.html` — welcome page, signature-dish preview, category gallery and restaurant contact details.
+- `menu.html` — full bilingual menu with search, Veg / Non-Veg / Spicy filters and sticky category navigation.
+- `specials.html` — separate signature-dishes page, listing every dish marked as special in the supplied printed menu.
+- `review.html` — bilingual Google review landing page. The official Google review destination is not activated until the restaurant supplies the exact link.
+
+All internal navigation uses normal same-tab page links. The menu and signature-dishes experiences are separate pages, not scroll sections on the homepage.
+
+## Run locally (Windows PowerShell)
+
+From the repository root:
+
+```powershell
+python -m http.server 5500
 ```
 
-## Files
-- `index.html` — landing page, featured dishes, full menu, Google review CTA, terms and contact.
-- `review.html` and `review.js` — dedicated bilingual review landing page, ready for the official Google review URL and later QR generation.
-- `style.css` — responsive layout and typography.
-- `menu-data.js` — line-by-line menu transcribed in the original printed-page order.
-- `app.js` — bilingual interface, bilingual dish names and categories, search and filters.
-- `assets/dvr-7-senses-logo.webp` — exact supplied primary logo artwork with its white canvas removed; no SVG recreation.
+Open `http://localhost:5500`. Python's `py` launcher is not required; use `python` when that is the command available on your Windows installation. The site is static HTML, CSS and JavaScript, so npm is not required.
 
-## Language and typography
-- English and Telugu item/category names are displayed together with equal visual priority.
-- The interface language toggle changes supporting UI copy; it does not hide either menu language.
-- Noto Sans Telugu is used for readable Telugu body text; Noto Serif Telugu is used for display headings.
-- Telugu names were transcribed from the supplied menu artwork and should be proofread by the restaurant before launch.
+## Menu content and preservation
 
-## Menu data notes
-- The current supplied menu images yield 246 separately listed menu rows across 31 sections (including separately printed duplicate-heading sections). Multi-option rows can represent more than one selectable variant, so this row count is not a claim that the restaurant's complete product catalogue has exactly 246 variants.
-- Item names, category sequence and printed prices are taken from the supplied menu-page images.
-- The printed menu contains two separate "Non-Veg Curries" sections on different pages. Both are preserved separately at their respective positions.
-- The Red Bull / Energy Drinks section is included between Fresh Drinks and Mocktails, matching the supplied page sequence.
-- Three special biryani options have a dash in the printed price column; no price is invented.
-- The Swiggy receipt was reference-only and was not used to alter menu prices or add billing features.
-- Dish photographs are not invented. The text-first menu can be enriched with owner-approved dish photography later.
+- `menu-data.js` — source of truth for every category, English/Telugu name, printed price, food type and special/spicy marker.
+- The currently supplied printed-menu photos yield 246 separately listed menu rows across 31 categories.
+- The original printed category sequence is preserved, including the two separate Non-Veg Curries sections.
+- Prices are displayed as transcribed. A dash (—) remains unpriced; no estimate is inserted.
+- Dish/category names and prices should be confirmed by the restaurant before production use.
 
-## Google Reviews
-The review button is prepared but does not redirect until the owner provides the exact Google Business Profile "Get more reviews" link. A dedicated bilingual `review.html` QR landing page is prepared; its final QR code should be generated after the site has a public URL and the official review link is configured. A direct review link and a static QR image do not require Places API.
+## Design and behaviour
 
-## Social account
-- Instagram: [@dvr7senses](https://www.instagram.com/dvr7senses/). The profile link is included in the site footer and review landing page.
+- The welcome page follows a hospitality-focused welcome → signature dishes → category discovery → visit/contact flow inspired by the supplied Suprabhath reference repository.
+- The 7 Senses logo, name, content and forest-green / warm-gold identity remain specific to 7 Senses.
+- `menu.html` has a sticky header and sticky search/filter/category toolbar. The active category chip tracks vertical scrolling and horizontally recentres within the category strip.
+- Menu entries are displayed in two columns on phones and larger screens. Each category fills its left item column top-to-bottom, then continues in the right column.
+- Search matches English and Telugu dish names and category labels.
+- The full signature page reads special markers directly from `menu-data.js`; it does not maintain a separate duplicate menu list.
+- Category photos are expected in `assets/categories/`, named as documented in `assets/categories/README.md`. Missing images show branded placeholders until approved photos are supplied.
+
+## Source files
+
+- `index.html` / `app.js` — welcome page.
+- `menu.html` / `menu.js` — menu browser.
+- `specials.html` / `specials.js` — signature dishes.
+- `review.html` / `review.js` — review landing page.
+- `style.css` — shared visual system and responsive layouts.
+- `menu-data.js` — menu source data.
+
+## Google Reviews and social
+
+- Instagram: [@dvr7senses](https://www.instagram.com/dvr7senses/)
+- The Google review button remains inactive until the official Google Business Profile review link is supplied and verified.
+- No Google Places API or invented review URL is used.
 
 ## Scope
-This is a standalone static website. It does not modify the restaurant's existing website and does not include ordering, payments, billing, or an administration backend unless later requested.
 
-
-## Category photographs
-- The homepage has one image placeholder per menu category, in printed-menu order.
-- Add category images to `assets/categories/` using the exact filenames in `assets/categories/README.md`. Use a landscape 16:10 crop, ideally 1200 × 750 px.
-- Missing photographs remain as labelled placeholder cards; the layout does not depend on images being available.
-
-## Chef Specials page
-- `specials.html` is a separate page linked from the homepage navigation and the featured-specials section.
-- `specials.js` reads all rows marked as special directly from `menu-data.js`, preserving their original order and prices.
-- Items whose printed price is a dash remain unpriced; the page does not invent a price.
+This is a standalone static digital menu. It does not modify the earlier restaurant website and does not include ordering, payment, billing or an admin backend.

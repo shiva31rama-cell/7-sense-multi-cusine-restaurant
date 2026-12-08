@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#213b2b">
+  <meta name="description" content="Browse all 7 Senses menu categories and dishes in English and Telugu.">
+  <title>Our Menu | 7 Senses Multi Cuisine Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<div class="topline"><span>DVR ENTERPRISES</span><i aria-hidden="true"></i><span>MULTI CUISINE RESTAURANT</span></div>
+<header class="site-header">
+  <a class="site-brand" href="index.html" aria-label="7 Senses home">
+    <img src="assets/dvr-7-senses-logo.webp" alt="Official DVR 7 Senses logo" width="48" height="48">
+    <span><strong>7 SENSES</strong><small>MULTI CUISINE RESTAURANT</small></span>
+  </a>
+  <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+    <a  href="index.html">Home</a>
+    <a aria-current="page" href="menu.html">Our Menu</a>
+    <a  href="specials.html">Signature Dishes</a>
+    <a href="index.html#visit">Visit Us</a>
+  </nav>
+  <div class="header-actions">
+    <a class="header-call" href="tel:08816251117">Call Us</a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </div>
+</header>
+<main>
+  <section class="menu-intro">
+    <p class="eyebrow">THE 7 SENSES COLLECTION</p>
+    <h1>Explore Our <em>Menu</em></h1>
+    <p>Browse all sections in the same sequence as the restaurant's printed menu.</p>
+    <p class="menu-intro-te" lang="te">మా మెనూలోని వంటకాలను మీకు నచ్చిన విభాగంలో చూడండి.</p>
+  </section>
+
+  <div class="menu-tools-sticky" id="menuTools">
+    <div class="menu-tools-inner">
+      <div class="menu-search-line">
+        <label class="menu-search">
+          <span aria-hidden="true">⌕</span>
+          <input id="menuSearch" type="search" placeholder="Search dishes in English or Telugu…" aria-label="Search dishes in English or Telugu">
+          <button id="clearSearch" type="button" aria-label="Clear search" hidden>×</button>
+        </label>
+        <div class="menu-filters" role="group" aria-label="Filter menu items">
+          <button type="button" class="filter-chip active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-chip" data-filter="veg" aria-pressed="false"><span class="veg-marker"></span> Veg</button>
+          <button type="button" class="filter-chip" data-filter="nonveg" aria-pressed="false"><span class="nonveg-marker"></span> Non-Veg</button>
+          <button type="button" class="filter-chip" data-filter="spicy" aria-pressed="false">♨ Spicy</button>
+        </div>
+      </div>
+      <div class="category-jump-line">
+        <span class="jump-label">JUMP TO</span>
+        <nav id="catRail" class="cat-rail" aria-label="Menu category navigation"></nav>
+      </div>
+      <div class="menu-result-line">
+        <span id="resultCount" aria-live="polite">Loading menu…</span>
+        <span>Printed-menu order preserved</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-main" id="menuMain">
+    <div id="menuGroups" class="menu-groups"></div>
+    <section class="menu-empty" id="emptyState" hidden>
+      <span>⌕</span><h2>No matching dishes found</h2>
+      <p>Try another name in English or Telugu, or clear the filters.</p>
+      <button type="button" id="resetFilters" class="button button-primary">Show all dishes</button>
+    </section>
+  </div>
+
+  <section class="menu-bottom-note">
+    <div><p class="eyebrow">A NOTE FROM OUR TEAM</p><h2>Prepared with care.<br><em>Served with warmth.</em></h2></div>
+    <p>Prices and item details follow the supplied printed menu. A dash (—) means that a price was not printed for that item. Please check with the restaurant team for current availability.</p>
+  </section>
+</main>
+
+<footer class="site-footer" id="contact">
+  <section class="footer-invite">
+    <img src="assets/dvr-7-senses-logo.webp" alt="" width="82" height="82" loading="lazy">
+    <p class="eyebrow">DVR ENTERPRISES · BHIMAVARAM</p>
+    <h2>A good meal is always worth sharing.</h2>
+    <p>Thoughtful food, warm hospitality and flavours to remember.</p>
+    <div class="footer-cta">
+      <a class="button button-primary" href="tel:08816251117">Call the Restaurant <span>↗</span></a>
+      <a class="button button-light" href="menu.html">Explore the Menu <span>↗</span></a>
+    </div>
+  </section>
+  <div class="footer-details">
+    <div class="footer-brand-block">
+      <a class="site-brand footer-brand" href="index.html">
+        <img src="assets/dvr-7-senses-logo.webp" alt="DVR 7 Senses logo" width="56" height="56" loading="lazy">
+        <span><strong>7 SENSES</strong><small>MULTI CUISINE RESTAURANT</small></span>
+      </a>
+      <p>Relish the Taste of India.</p>
+    </div>
+    <div>
+      <h3>Visit Us</h3>
+      <p>Near Alluri Sitaramaraju Statue,<br>JP Road, Bhimavaram,<br>Andhra Pradesh, India.</p>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <a href="tel:08816251117">0881 6251117</a>
+      <a href="tel:9542511117">9542511117</a>
+      <a href="tel:9542611117">9542611117</a>
+      <a href="mailto:info@sevensenses.co.in">info@sevensenses.co.in</a>
+    </div>
+    <div>
+      <h3>Stay Connected</h3>
+      <a class="social-link" href="https://www.instagram.com/dvr7senses/" target="_blank" rel="noopener noreferrer">Instagram · @dvr7senses ↗</a>
+      <a href="review.html">Share a Review ↗</a>
+      <a href="specials.html">Signature Dishes ↗</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span data-year></span> DVR Enterprises · 7 Senses</span>
+    <span>VEG · NON-VEG · MULTI CUISINE</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+<script src="menu-data.js"></script>
+<script src="menu.js"></script>
+</body>
+</html>
