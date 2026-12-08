@@ -112,6 +112,7 @@
 
   function foodMark(type) {
     if (type === 'both') return '<span class="food-label">VEG / NON-VEG · వెజ్ / నాన్ వెజ్</span>';
+    if (type === 'unmarked') return '<span class="food-label">BEVERAGE · పానీయం</span>';
     return '<span class="food-dot ' + (type === 'nonveg' ? 'nonveg' : 'veg') + '" aria-label="' + type + '"></span>';
   }
 
