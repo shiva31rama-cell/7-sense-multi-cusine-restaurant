@@ -39,3 +39,14 @@ The review button is prepared but does not redirect until the owner provides the
 
 ## Scope
 This is a standalone static website. It does not modify the restaurant's existing website and does not include ordering, payments, billing, or an administration backend unless later requested.
+
+
+## Category photographs
+- The homepage has one image placeholder per menu category, in printed-menu order.
+- Add category images to `assets/categories/` using the exact filenames in `assets/categories/README.md`. Use a landscape 16:10 crop, ideally 1200 × 750 px.
+- Missing photographs remain as labelled placeholder cards; the layout does not depend on images being available.
+
+## Chef Specials page
+- `specials.html` is a separate page linked from the homepage navigation and the featured-specials section.
+- `specials.js` reads all rows marked as special directly from `menu-data.js`, preserving their original order and prices.
+- Items whose printed price is a dash remain unpriced; the page does not invent a price.
