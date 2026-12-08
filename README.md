@@ -10,6 +10,7 @@ python -m http.server 8000
 
 ## Files
 - `index.html` — landing page, featured dishes, full menu, Google review CTA, terms and contact.
+- `review.html` and `review.js` — dedicated bilingual review landing page, ready for the official Google review URL and later QR generation.
 - `style.css` — responsive layout and typography.
 - `menu-data.js` — line-by-line menu transcribed in the original printed-page order.
 - `app.js` — bilingual interface, bilingual dish names and categories, search and filters.
@@ -31,7 +32,10 @@ python -m http.server 8000
 - Dish photographs are not invented. The text-first menu can be enriched with owner-approved dish photography later.
 
 ## Google Reviews
-The review button is prepared but does not redirect until the owner provides the exact Google Business Profile "Get more reviews" link. A direct review link needs no Places API.
+The review button is prepared but does not redirect until the owner provides the exact Google Business Profile "Get more reviews" link. A dedicated bilingual `review.html` QR landing page is prepared; its final QR code should be generated after the site has a public URL and the official review link is configured. A direct review link and a static QR image do not require Places API.
+
+## Social account
+- Instagram: [@dvr7senses](https://www.instagram.com/dvr7senses/). The profile link is included in the site footer and review landing page.
 
 ## Scope
 This is a standalone static website. It does not modify the restaurant's existing website and does not include ordering, payments, billing, or an administration backend unless later requested.
