@@ -132,6 +132,25 @@
     }).join('');
   }
 
+  function renderCategoryGallery() {
+    const host = $('categoryGalleryGrid');
+    if (!host) return;
+    host.innerHTML = groups.map((group, index) => {
+      const imageName = group.id + '.webp';
+      const imagePath = 'assets/categories/' + imageName;
+      return '<a class="category-tile" href="#category-' + group.id + '" data-gallery-category="' + group.id + '">' +
+        '<div class="category-photo-frame">' +
+          '<img class="category-photo" src="' + imagePath + '" alt="' + escapeHtml(group.en) + ' category photograph" loading="lazy" onload="this.classList.add(\'loaded\')" onerror="this.classList.add(\'missing\')">' +
+          '<div class="category-placeholder"><span class="placeholder-mark">✦</span><small>ADD CATEGORY IMAGE</small><code>' + imageName + '</code></div>' +
+        '</div>' +
+        '<div class="category-tile-copy"><span class="category-tile-number">' + String(index + 1).padStart(2, '0') + '</span>' +
+          '<div><h3 lang="en">' + escapeHtml(group.en) + '</h3><p lang="te">' + escapeHtml(group.te) + '</p></div>' +
+          '<span class="category-tile-arrow" aria-hidden="true">↗</span>' +
+        '</div>' +
+      '</a>';
+    }).join('');
+  }
+
   function renderCategories() {
     const allButton = '<button class="category-pill ' + (activeCategory === 'all' ? 'active' : '') + '" data-category="all"><span lang="en">All categories</span><span lang="te">అన్ని కేటగిరీలు</span></button>';
     const categoryButtons = groups.map(group =>
@@ -236,6 +255,7 @@
     $('termsHeading').innerHTML = text.termsTitle;
     renderTerms();
     renderSpecials();
+    renderCategoryGallery();
     renderMenu();
   }
 
@@ -259,6 +279,21 @@
       item.classList.toggle('chosen', item === button)
     );
     renderMenu();
+  });
+
+  $('categoryGalleryGrid').addEventListener('click', event => {
+    const card = event.target.closest('[data-gallery-category]');
+    if (!card) return;
+    const groupId = card.dataset.galleryCategory;
+    activeCategory = groupId;
+    activeFilter = 'all';
+    $('searchInput').value = '';
+    document.querySelectorAll('.filters button').forEach(button =>
+      button.classList.toggle('chosen', button.dataset.filter === 'all')
+    );
+    renderMenu();
+    const section = $('category-' + groupId);
+    if (section) section.scrollIntoView({behavior:'smooth', block:'start'});
   });
 
   $('catRail').addEventListener('click', event => {
