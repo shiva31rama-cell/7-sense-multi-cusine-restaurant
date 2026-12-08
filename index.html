@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#172319"><meta name="description" content="7 Senses Multi Cuisine Restaurant digital menu in English and Telugu.">
+<title>7 Senses | DVR Enterprises</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topline">✦ DVR ENTERPRISES <i>|</i> MULTI CUISINE RESTAURANT ✦</div>
+<header class="header">
+<a class="brand" href="#home"><img src="assets/dvr-7-senses-logo.webp" alt="DVR 7 Senses official logo"><span><b>7 SENSES</b><small>MULTI CUISINE RESTAURANT</small></span></a>
+<nav id="nav"><a href="#home">Home</a><a href="#specials">Chef Specials</a><a href="#menu">Full Menu</a><a href="#contact">Contact</a></nav>
+<div class="actions"><button id="languageToggle" class="lang">◎ <span id="langLabel">తెలుగు</span></button><a class="top-button" href="#menu"><span id="viewTop">View Menu</span> ↗</a><button id="menuToggle" class="mobile-toggle" aria-label="Toggle navigation">☰</button></div>
+</header>
+<main>
+<section class="hero" id="home">
+<div class="hero-copy"><p class="eyebrow">VEG <i>·</i> NON-VEG <i>·</i> SPICY <i>·</i> CHEF SPECIAL</p>
+<h1 id="heroTitle">Relish the<br><em>Taste of India.</em></h1>
+<p id="heroText" class="hero-text">A menu made for every craving — from familiar favourites to signature flavours from across India.</p>
+<div class="hero-buttons"><a class="btn gold" href="#menu"><span id="viewMenu">View Full Menu</span> <b>↗</b></a><a class="btn ghost" href="#specials"><span id="viewSpecial">Explore Chef Specials</span> ↓</a></div>
+<p class="hero-caption"><span></span><span id="heroCaption">Good food. Warm hospitality. Seven senses.</span></p></div>
+<div class="hero-mark"><div class="ring"></div><img src="assets/dvr-7-senses-logo.webp" alt="DVR 7 Senses logo"><p>RELISH THE TASTE OF INDIA</p><small>BHIMAVARAM · ANDHRA PRADESH</small></div>
+</section>
+<section class="special-section wrap" id="specials">
+<div class="section-title"><div><small class="kicker">A SIGNATURE SELECTION</small><h2 id="specialHeading">Chef's <em>Specials</em></h2><p id="specialIntro">A few of the restaurant's distinctly named house specials.</p></div><a href="#menu" class="minor-link">See the complete menu ↗</a></div>
+<div id="specialGrid" class="special-grid"></div><p class="disclaimer">Featured dishes and prices are taken from the supplied printed menu. Items without a printed price are not assigned an invented price.</p>
+</section>
+<section class="menu-section" id="menu">
+<div class="menu-title"><small class="kicker">THE COMPLETE COLLECTION</small><h2 id="menuHeading">Explore the <em>Menu</em></h2><p id="menuIntro">Browse each section in the same sequence as the restaurant's printed menu.</p></div>
+<div class="controls"><label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Search dishes in English or Telugu"><button id="clearSearch" aria-label="Clear search">×</button></label><div class="filters"><button data-filter="all" class="chosen" id="allFilter">All items</button><button data-filter="veg" id="vegFilter">◧ Veg</button><button data-filter="nonveg" id="nonvegFilter">◩ Non-Veg</button><button data-filter="spicy" id="spicyFilter">♨ Spicy</button></div></div>
+<div class="cat-label" id="catLabel">BROWSE CATEGORIES</div><nav class="cat-rail" id="catRail" aria-label="Menu categories"></nav>
+<div class="menu-meta"><span id="resultCount"></span><span id="orderNote">Original printed-menu order preserved</span></div>
+<div id="menuGroups" class="menu-groups"></div>
+<div id="emptyState" class="empty" hidden><b>⌕</b><h3 id="emptyTitle">No matching dishes</h3><p id="emptyText">Try another search term or clear the filters.</p><button id="resetFilters">Reset filters</button></div>
+</section>
+<section class="review-band"><div class="stars">★★★★★</div><div><small class="kicker">YOUR EXPERIENCE MATTERS</small><h2 id="reviewTitle">Enjoyed your visit?</h2><p id="reviewText">Share your experience with us on Google.</p></div><button id="reviewButton">Write a Google Review ↗</button><p id="reviewHelp" class="review-help">The official Google review link will be connected after the restaurant shares it.</p></section>
+<section class="terms wrap"><div class="menu-title"><small class="kicker">PLEASE TAKE A MOMENT</small><h2 id="termsHeading">Terms & <em>Conditions</em></h2></div><div id="termsGrid" class="terms-grid"></div></section>
+</main>
+<footer id="contact"><div class="footer-grid"><div class="footer-brand"><img src="assets/dvr-7-senses-logo.webp" alt="DVR 7 Senses logo"><div><b>7 SENSES</b><small>MULTI CUISINE RESTAURANT</small><span>RELISH THE TASTE OF INDIA</span></div></div><div><small>VISIT US</small><p>Near Alluri Sitaramaraju Statue,<br>JP Road, Bhimavaram,<br>Andhra Pradesh, India.</p></div><div><small>CONTACT</small><a href="tel:08816251117">0881 6251117</a><a href="tel:9542511117">9542511117</a><a href="tel:9542611117">9542611117</a><a href="mailto:info@sevensenses.co.in">info@sevensenses.co.in</a></div><div><small>FOLLOW</small><a href="https://www.instagram.com/dvr7senses/" target="_blank" rel="noreferrer">@dvr7senses ↗</a><p class="muted">For delivery availability, please contact the restaurant team.</p></div></div><div class="footer-bottom"><span>© <span id="year"></span> DVR Enterprises · 7 Senses</span><span>VEG · NON-VEG · SPICY · CHEF SPECIAL</span><a href="#home">Back to top ↑</a></div></footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="menu-data.js"></script><script src="app.js"></script>
+</body></html>
