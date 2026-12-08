@@ -57,3 +57,12 @@ Open `http://localhost:5500`. Python's `py` launcher is not required; use `pytho
 ## Scope
 
 This is a standalone static digital menu. It does not modify the earlier restaurant website and does not include ordering, payment, billing or an admin backend.
+
+
+## Interactive search, language and contact
+
+- Predictive search suggests matching menu items and categories while the customer types. Selecting a dish filters the menu and scrolls directly to that item.
+- Suggestions try an individual file under `assets/dishes/`, then the corresponding category photograph, and finally a branded 7S placeholder. See `assets/dishes/README.md`.
+- The header language toggle persists English/Telugu preference across the homepage, menu and signature page. Dish names and categories remain visible in both languages.
+- Header controls include Instagram, WhatsApp and phone actions.
+- WhatsApp is configured to use the existing mobile contact +91 95425 11117. Confirm that this is the restaurant's WhatsApp-enabled number before wider publication.

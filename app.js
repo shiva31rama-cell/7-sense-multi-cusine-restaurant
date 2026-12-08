@@ -48,7 +48,7 @@
   function renderSignaturePreview() {
     const host = $("signaturePreview");
     if (!host) return;
-    const chosen = specialItems.slice(0, 6);
+    const chosen = specialItems.slice(0, 15);
     host.innerHTML = chosen.map((item) => {
       const id = "signature-" + slug(item.name);
       const type = item.type === "veg" ? "VEG" : item.type === "nonveg" ? "NON-VEG" : "VEG / NON-VEG";
