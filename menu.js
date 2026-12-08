@@ -61,7 +61,7 @@
   }
   function renderItem(item){
     const tags=(item.special?'<span class="item-tag special">CHEF SPECIAL · చెఫ్ ప్రత్యేకం</span>':"")+(item.spicy?'<span class="item-tag spicy">♨ SPICY · కారం</span>':"");
-    return '<article class="menu-item" id="'+escapeHtml(item.domId)+'" tabindex="-1"><div class="menu-item-top"><div class="menu-item-name-wrap">'+foodMark(item.type)+'<h3 lang="en">'+escapeHtml(item.name)+'</h3></div><strong class="menu-price">'+priceLabel(item.price)+'</strong></div><p class="menu-item-telugu" lang="te">'+escapeHtml(item.telugu)+'</p>'+(tags?'<div class="menu-item-tags">'+tags+'</div>':"")+'</article>';
+    return '<article class="menu-item" role="listitem" id="'+escapeHtml(item.domId)+'" tabindex="-1"><div class="menu-item-top"><div class="menu-item-name-wrap">'+foodMark(item.type)+'<h3 lang="en">'+escapeHtml(item.name)+'</h3></div><strong class="menu-price">'+priceLabel(item.price)+'</strong></div><p class="menu-item-telugu" lang="te">'+escapeHtml(item.telugu)+'</p>'+(tags?'<div class="menu-item-tags">'+tags+'</div>':"")+'</article>';
   }
   function splitInTwo(rows){
     const mid=Math.ceil(rows.length/2);

@@ -66,3 +66,12 @@ This is a standalone static digital menu. It does not modify the earlier restaur
 - The header language toggle persists English/Telugu preference across the homepage, menu and signature page. Dish names and categories remain visible in both languages.
 - Header controls include Instagram, WhatsApp and phone actions.
 - WhatsApp is configured to use the existing mobile contact +91 95425 11117. Confirm that this is the restaurant's WhatsApp-enabled number before wider publication.
+
+
+## Four selectable colour themes
+
+The site now includes four coordinated themes: **Standard** (forest green and warm gold), **Dark**, **Saffron**, and **Ocean**. The theme selector is available from the main page headers and the review page. The selected theme is stored in browser local storage and follows the visitor across the site's pages.
+
+## Current implementation audit
+
+See [IMPLEMENTATION_AUDIT.md](IMPLEMENTATION_AUDIT.md) for the code-review findings, pending owner-supplied content, and the mobile/desktop verification checklist. The audit distinguishes static code checks from browser-based visual QA; it does not claim that unperformed device testing has passed.

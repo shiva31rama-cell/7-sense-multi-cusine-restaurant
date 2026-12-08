@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>try{var savedTheme=localStorage.getItem("7senses-theme");document.documentElement.dataset.theme=["standard","dark","saffron","ocean"].includes(savedTheme)?savedTheme:"standard";}catch(e){document.documentElement.dataset.theme="standard";}</script>
   <meta name="theme-color" content="#172319">
   <meta name="robots" content="noindex,nofollow">
   <title>Share Your Experience | 7 Senses</title>
@@ -10,10 +11,24 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="theme.css">
 </head>
 <body>
   <div class="topline"><span>DVR ENTERPRISES</span><i aria-hidden="true"></i><span>MULTI CUISINE RESTAURANT</span></div>
   <main class="review-page">
+    <div class="review-theme-control"><details class="theme-picker">
+  <summary aria-label="Choose website theme" title="Choose website theme">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18h1.1a2 2 0 0 0 1.7-3.1 1.9 1.9 0 0 1 1.6-2.9H18a3 3 0 0 0 3-3c0-5-4-9-9-9Z" fill="none" stroke="currentColor" stroke-width="1.65"/><circle cx="7.8" cy="10" r="1" fill="currentColor"/><circle cx="11.6" cy="6.8" r="1" fill="currentColor"/><circle cx="16" cy="8.5" r="1" fill="currentColor"/></svg>
+    <span class="visually-hidden">Choose website theme</span>
+  </summary>
+  <div class="theme-picker-panel" role="group" aria-label="Choose website theme">
+    <p class="theme-picker-title">Appearance</p>
+    <button type="button" data-theme-choice="standard" aria-pressed="true"><span class="theme-swatch theme-swatch-standard"></span><span>Standard</span></button>
+    <button type="button" data-theme-choice="dark" aria-pressed="false"><span class="theme-swatch theme-swatch-dark"></span><span>Dark</span></button>
+    <button type="button" data-theme-choice="saffron" aria-pressed="false"><span class="theme-swatch theme-swatch-saffron"></span><span>Saffron</span></button>
+    <button type="button" data-theme-choice="ocean" aria-pressed="false"><span class="theme-swatch theme-swatch-ocean"></span><span>Ocean</span></button>
+  </div>
+</details></div>
     <section class="review-card" aria-labelledby="review-title">
       <img class="review-logo" src="assets/dvr-7-senses-logo.webp" alt="DVR 7 Senses restaurant logo">
       <p class="kicker">WE VALUE YOUR EXPERIENCE</p>
@@ -40,5 +55,6 @@
     </section>
   </main>
   <script src="review.js"></script>
+  <script src="theme.js"></script>
 </body>
 </html>
