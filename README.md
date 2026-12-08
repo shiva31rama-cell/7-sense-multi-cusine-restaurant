@@ -1,25 +1,35 @@
 # 7 Senses — DVR Enterprises Digital Menu
 
-Static, mobile-first English/Telugu menu for 7 Senses Multi Cuisine Restaurant, Bhimavaram.
+Static, mobile-first English/Telugu digital menu for 7 Senses Multi Cuisine Restaurant, Bhimavaram.
 
 ## Run
-Open index.html directly in a browser, or run: python -m http.server 8000
+Open `index.html` directly in a browser, or run:
+```bash
+python -m http.server 8000
+```
 
 ## Files
-- index.html — landing page, featured specials, menu, Google review CTA, terms and contact.
-- style.css — responsive styles.
-- menu-data.js — menu data in the uploaded printed-menu order.
-- app.js — bilingual UI, search, category navigation and filters.
-- assets/dvr-7-senses-logo.webp — supplied primary logo; white canvas removed, artwork not redrawn.
+- `index.html` — landing page, featured dishes, full menu, Google review CTA, terms and contact.
+- `style.css` — responsive layout and typography.
+- `menu-data.js` — line-by-line menu transcribed in the original printed-page order.
+- `app.js` — bilingual interface, bilingual dish names and categories, search and filters.
+- `assets/dvr-7-senses-logo.webp` — exact supplied primary logo artwork with its white canvas removed; no SVG recreation.
 
-## Accuracy notes
-- Item sequence and prices were transcribed from the supplied printed menu images.
-- Printed dashes remain dashes; no missing prices have been invented.
-- Telugu labels should be owner-checked against the original artwork before public launch.
-- The supplied Swiggy receipt shows delivery-channel prices that differ from some printed menu prices. It was not used to overwrite printed-menu prices.
-- Dish photographs have not been invented; the menu uses a clear text-first listing until approved dish photos are supplied.
+## Language and typography
+- English and Telugu item/category names are displayed together with equal visual priority.
+- The interface language toggle changes supporting UI copy; it does not hide either menu language.
+- Noto Sans Telugu is used for readable Telugu body text; Noto Serif Telugu is used for display headings.
+- Telugu names were transcribed from the supplied menu artwork and should be proofread by the restaurant before launch.
+
+## Menu data notes
+- Item names, category sequence and printed prices are taken from the supplied menu-page images.
+- The printed menu contains two separate "Non-Veg Curries" sections on different pages. Both are preserved separately at their respective positions.
+- Three special biryani options have a dash in the printed price column; no price is invented.
+- The Swiggy receipt was reference-only and was not used to alter menu prices or add billing features.
+- Dish photographs are not invented. The text-first menu can be enriched with owner-approved dish photography later.
 
 ## Google Reviews
-The review button is present but intentionally waits for the exact official Google Business Profile review URL from the owner. Do not guess the listing URL. A direct review link does not require Places API.
+The review button is prepared but does not redirect until the owner provides the exact Google Business Profile "Get more reviews" link. A direct review link needs no Places API.
 
-This project is a static website and can be hosted on GitHub Pages, Cloudflare Pages, Netlify or another static host.
+## Scope
+This is a standalone static website. It does not modify the restaurant's existing website and does not include ordering, payments, billing, or an administration backend unless later requested.
