@@ -198,6 +198,7 @@ html[data-theme] .instagram-profile { background:var(--forest-soft); border-colo
 .review-theme-control { position:absolute; top:18px; right:18px; z-index:5; }
 .review-theme-control .theme-picker>summary { width:40px; height:40px; }
 @media(max-width:700px) {
+  .review-theme-control .theme-picker-panel { right:0; }
   .theme-picker>summary { width:30px; height:30px; }
   .theme-picker>summary svg { width:15px; height:15px; }
   .theme-picker-panel { right:-38px; }
@@ -207,4 +208,11 @@ html[data-theme] .instagram-profile { background:var(--forest-soft); border-colo
 @media(max-width:370px) {
   .theme-picker>summary { width:27px; height:27px; }
   .header-actions { gap:3px; }
+}
+@media(max-width:340px) {
+  .site-header { padding-inline:6px; gap:4px; }
+  .site-brand { gap:6px; }
+  .site-brand img { width:32px; height:32px; }
+  .site-header .header-icon[href*="instagram.com"] { display:none; }
+  .header-actions { gap:2px; }
 }
