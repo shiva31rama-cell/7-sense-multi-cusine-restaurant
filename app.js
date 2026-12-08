@@ -136,12 +136,10 @@
     const host = $('categoryGalleryGrid');
     if (!host) return;
     host.innerHTML = groups.map((group, index) => {
-      const imageName = group.id + '.webp';
-      const imagePath = 'assets/categories/' + imageName;
       return '<a class="category-tile" href="#category-' + group.id + '" data-gallery-category="' + group.id + '">' +
         '<div class="category-photo-frame">' +
-          '<img class="category-photo" src="' + imagePath + '" alt="' + escapeHtml(group.en) + ' category photograph" loading="lazy" onload="this.classList.add(\'loaded\')" onerror="this.classList.add(\'missing\')">' +
-          '<div class="category-placeholder"><span class="placeholder-mark">✦</span><small>ADD CATEGORY IMAGE</small><code>' + imageName + '</code></div>' +
+          '<img class="category-photo" data-category-image="' + group.id + '" alt="' + escapeHtml(group.en) + ' category photograph" loading="lazy">' +
+          '<div class="category-placeholder"><span class="placeholder-mark">✦</span><small>ADD CATEGORY IMAGE</small><code>' + group.id + '.webp / .jpg / .png</code></div>' +
         '</div>' +
         '<div class="category-tile-copy"><span class="category-tile-number">' + String(index + 1).padStart(2, '0') + '</span>' +
           '<div><h3 lang="en">' + escapeHtml(group.en) + '</h3><p lang="te">' + escapeHtml(group.te) + '</p></div>' +
@@ -149,6 +147,22 @@
         '</div>' +
       '</a>';
     }).join('');
+
+    const extensions = ['webp', 'jpg', 'jpeg', 'png'];
+    host.querySelectorAll('[data-category-image]').forEach(image => {
+      const categoryId = image.dataset.categoryImage;
+      let extensionIndex = 0;
+      image.onerror = () => {
+        extensionIndex += 1;
+        if (extensionIndex < extensions.length) {
+          image.src = 'assets/categories/' + categoryId + '.' + extensions[extensionIndex];
+        } else {
+          image.classList.add('missing');
+        }
+      };
+      image.onload = () => image.classList.add('loaded');
+      image.src = 'assets/categories/' + categoryId + '.' + extensions[extensionIndex];
+    });
   }
 
   function renderCategories() {
