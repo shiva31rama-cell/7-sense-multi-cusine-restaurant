@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
 <title id="title">7 Senses</title><desc id="desc">7 Senses Multi Cuisine Restaurant</desc>
-<g text-anchor="middle">
-<text x="500" y="142" font-family="'Cormorant Garamond', Georgia, serif" font-size="164" font-weight="600" letter-spacing="2" fill="#203b2b"><tspan fill="#b99557">7</tspan><tspan dx="16">SENSES</tspan></text>
+<g>
+<text x="150" y="142" font-family="'Cormorant Garamond', Georgia, serif" font-size="164" font-weight="600" fill="#b99557">7</text>
+<text x="575" y="142" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="164" font-weight="600" letter-spacing="2" fill="#203b2b">SENSES</text>
 <path d="M174 171 Q500 207 826 171" fill="none" stroke="#b99557" stroke-width="5" stroke-linecap="round"/>
-<path d="M465 187 H535" fill="none" stroke="#b99557" stroke-width="2"/>
-<text x="500" y="237" font-family="Outfit, Arial, sans-serif" font-size="34" font-weight="600" letter-spacing="11" fill="#203b2b">MULTI CUISINE RESTAURANT</text>
+<text x="500" y="237" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="34" font-weight="600" letter-spacing="11" fill="#203b2b">MULTI CUISINE RESTAURANT</text>
 </g></svg>
