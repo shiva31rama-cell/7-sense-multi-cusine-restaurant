@@ -95,7 +95,7 @@ This repository is a responsive static website, not a native Android/iOS applica
 ## Official logo and tagline cleanup
 
 - Replaced the invented wordmark and geometric 7S mark with the exact official owner-supplied emblem.
-- Added `assets/7-senses-official-transparent.webp`, a transparent-background version of the supplied emblem. The white canvas outside the circular logo was removed while preserving the gold outer ring and original artwork.
+- The owner-uploaded original crest is available at `assets/senses-official-logo.png`; the website now maps this exact file without redrawing or recolouring it.
 - Updated every active logo placement and favicon to use this one asset: homepage, menu, signature dishes, review page, footer and dish-detail popup.
 - Removed the old invented SVG wordmark, monogram and previous logo asset from the repository.
 - Removed the unwanted homepage tagline and its divider from homepage HTML, shared CSS and theme selectors.
@@ -112,3 +112,13 @@ This repository is a responsive static website, not a native Android/iOS applica
 - Added narrow-screen sizing rules for 370px and 340px widths and explicit theme overrides so the emblem stays transparent and the HTML wordmark stays readable in Standard, Dark, Saffron and Ocean themes.
 - Verification performed: all eight JavaScript files pass syntax parsing; CSS braces balance; all four HTML pages reference the official emblem and the intended wordmark markup; obsolete logo asset references are absent from page HTML.
 - A live browser screenshot pass was not available during this repository update, so final visual verification on actual mobile and desktop browsers remains outstanding.
+
+
+## Owner-uploaded logo mapped into website
+
+- Replaced active page and dish-dialog references to the previous logo with `assets/senses-official-logo.png`, the PNG uploaded by the owner.
+- Updated favicon references to the uploaded PNG.
+- The exact PNG is used in the header, homepage hero, menu-page brand tag, signature-dishes header/footer, review page, footer and dish-detail popup.
+- CSS applies a circular crop; the uploaded artwork itself is not altered.
+- The separate HTML wordmark and restaurant descriptor remain alongside the image.
+- Browser screenshot QA has not been performed in this update.
