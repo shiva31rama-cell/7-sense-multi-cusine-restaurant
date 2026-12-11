@@ -561,3 +561,27 @@ img{display:block;max-width:100%}
   .welcome-note { gap:6px; letter-spacing:.08em; }
   .welcome-note span { flex-basis:14px; }
 }
+
+/* New horizontal identity: left-side 7S emblem + vivid, legible wordmark. */
+.site-brand .brand-wordmark-header {
+  width:clamp(145px,15vw,190px);
+  max-height:52px;
+}
+.site-brand:hover .brand-wordmark-header { transform:translateY(-1px) scale(1.015); }
+.site-brand .brand-wordmark-footer { width:225px; }
+.brand-wordmark-hero { max-width:490px; }
+.brand-wordmark-invite { max-width:290px; }
+@media(max-width:700px) {
+  .site-brand .brand-wordmark-header {
+    width:clamp(116px,36vw,152px);
+    max-height:43px;
+  }
+  .site-brand .brand-wordmark-footer { width:195px; }
+  .brand-wordmark-hero { max-width:390px; }
+}
+@media(max-width:370px) {
+  .site-brand .brand-wordmark-header { width:106px; max-height:37px; }
+}
+@media(max-width:340px) {
+  .site-brand .brand-wordmark-header { width:100px; max-height:34px; }
+}
