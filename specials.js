@@ -15,7 +15,7 @@
     })));
   const text = (en, te) => language === "te" ? te : en;
   const slug = (value) => String(value).toLowerCase()
-    .normalize("NFD").replace(/[\\u0300-\\u036f]/g, "")
+    .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
     .replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   function foodType(type) {
     if (type === "veg") return text("VEGETARIAN", "శాకాహారం");
