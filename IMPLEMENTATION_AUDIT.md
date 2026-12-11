@@ -61,3 +61,32 @@ For every viewport, inspect all four themes. On the menu page, also test search 
 ## Scope boundary
 
 This repository is a responsive static website, not a native Android/iOS application. The mobile/desktop checks above therefore refer to website views at mobile and desktop viewport sizes. Ordering, payment, billing, an admin backend, and native app screens are outside the current implementation scope.
+
+
+## Six-phase menu and ordering interaction implementation
+
+**Latest implementation commit:** `92fca87ea735ecbc19e4054c612e288b9c58ae09`
+
+1. **Category navigation:** corrected the category rail renderer to read the nested category object. English and Telugu category labels now populate the rail. Active category tracking remains tied to vertical scrolling, and the selected chip is centered into view horizontally.
+2. **Contact actions:** added clearly labelled Instagram, WhatsApp and phone actions on the menu and signature pages, with recognizable icons and distinct colours. The header contact icons also receive theme-aware colour treatment.
+3. **Dish details:** menu and signature dish cards open a medium-height bottom-sheet dialog. It displays the official restaurant logo, category, English/Telugu item name, printed price and a short description inferred from the dish name/category. These descriptions are general menu copy, not chef-verified recipe, ingredient or allergen statements.
+4. **Mobile menu layout:** menu dishes remain in two columns at mobile widths. Type and controls are adjusted at narrow breakpoints.
+5. **Signature selection:** the page renders 15 positions. Nine currently verified printed-menu specials are populated; six clearly labelled positions are reserved for the additional dish details the restaurant will supply. Dish image slots look for owner-provided files under `assets/dishes/`; no AI or stock food photos are presented as restaurant photography.
+6. **Cart:** menu and populated signature dishes have plus controls. The cart stores selections in browser local storage, supports quantity increase/decrease, shows a cart count, and creates a WhatsApp enquiry message containing the selected item names, quantities and printed prices. It does not calculate a checkout total because some menu prices are variants and no ordering/payment backend has been supplied.
+
+### Static verification performed for this pass
+
+- `menu.js`, `specials.js`, and `commerce.js` parse successfully.
+- A simulated signature renderer produced exactly 15 cards: 9 populated items and 6 pending slots.
+- The original menu dataset hash is unchanged; 31 categories and 246 menu rows remain.
+- Mobile two-column menu and signature CSS rules are present.
+- Combined CSS brace counts are balanced.
+- Menu, signature and homepage HTML load the shared commerce script.
+
+### Still required before production sign-off
+
+- Browser/device visual testing has not been performed in this pass. Verify category tracking, bottom-sheet height, cart controls and touch targets at 320, 360, 390 and 430 px, tablet and desktop widths.
+- Actual restaurant dish photographs are still needed for the 9 populated signature cards and any menu item that should show a photo. The UI deliberately uses a branded placeholder when an approved image is absent.
+- Six remaining signature dish names, categories, Telugu names, prices and owner-approved photos/descriptions are pending.
+- Confirm that +91 95425 11117 is the restaurant's official WhatsApp-enabled number before publication.
+- The cart is a menu-selection/enquiry aid, not a confirmed order, payment or kitchen ticketing system.
