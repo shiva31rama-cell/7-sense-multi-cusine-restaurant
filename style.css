@@ -410,3 +410,79 @@ img{display:block;max-width:100%}
   .language-toggle{min-width:39px;padding:0 4px;font-size:7px}
   .nav-toggle{width:30px;height:30px}
 }
+
+/* Contact actions, dish detail sheet and cart controls. */
+.quick-contact-strip{width:min(100% - 30px,1220px);margin:12px auto 10px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.quick-contact{min-width:0;min-height:48px;padding:7px 12px;border:1px solid transparent;border-radius:12px;display:grid;grid-template-columns:30px minmax(0,1fr);grid-template-rows:auto auto;align-items:center;column-gap:9px;text-decoration:none;transition:transform .18s,filter .18s}
+.quick-contact:hover{transform:translateY(-2px);filter:saturate(1.12)}
+.quick-contact>span{grid-row:1/span 2;width:29px;height:29px;border-radius:9px;display:grid;place-items:center;color:#fff;font-size:18px;font-weight:700}
+.quick-contact b{font-size:10px;line-height:1.15}.quick-contact small{font-size:8px;opacity:.8;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.instagram-contact{background:#f9edf1;border-color:#efd6df;color:#853d5e}.instagram-contact>span{background:linear-gradient(145deg,#6d3a91,#d44d74,#e7a04a)}
+.whatsapp-contact{background:#eaf6ed;border-color:#cfe8d4;color:#176d3b}.whatsapp-contact>span{background:#20a65a}
+.call-contact{background:#edf2fa;border-color:#d6e0f0;color:#315b91}.call-contact>span{background:#376eae}
+.category-jump-line{align-items:stretch}
+.cat-rail{min-height:47px;padding:2px 2px 7px;gap:7px}
+.category-chip{min-height:39px;padding:5px 12px;flex:none}
+.category-chip span{font-size:9px}.category-chip small{font-size:8px}
+.category-chip.is-active{outline:2px solid color-mix(in srgb,var(--gold) 45%,transparent);outline-offset:1px}
+.menu-category{scroll-margin-top:calc(var(--header-height) + 174px)}
+.menu-item{position:relative;padding:0;overflow:hidden}
+.menu-item-open{display:block;width:100%;min-height:74px;padding:9px 35px 9px 10px;border:0;border-radius:inherit;background:transparent;color:inherit;text-align:left;cursor:pointer}
+.menu-item-open:focus-visible,.add-to-cart:focus-visible,.quick-contact:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.add-to-cart{width:29px;height:29px;position:absolute;right:7px;bottom:7px;display:grid;place-items:center;border:0;border-radius:50%;background:var(--forest);color:#fff;font-size:21px;line-height:1;font-weight:500;box-shadow:0 3px 9px rgba(0,0,0,.14);cursor:pointer;transition:transform .15s,background .15s}
+.add-to-cart:hover{transform:scale(1.08);background:var(--red)}.add-to-cart.is-added{background:#23834b;font-size:15px}
+.cart-fab{position:fixed;right:17px;bottom:17px;z-index:190;display:flex;align-items:center;gap:8px;min-height:48px;padding:0 15px;border:0;border-radius:999px;background:var(--forest);color:#fff;box-shadow:0 8px 26px rgba(0,0,0,.24);font:600 12px var(--sans);cursor:pointer}
+.cart-fab>span:first-child{font-size:19px}.cart-fab b{min-width:21px;height:21px;padding:0 5px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:#18251b;font-size:10px}
+.food-dialog,.cart-dialog{width:min(560px,calc(100% - 28px));max-width:none;max-height:min(78dvh,720px);margin:auto auto 0;padding:0;border:1px solid var(--line);border-bottom:0;border-radius:22px 22px 0 0;background:var(--paper);color:var(--ink);box-shadow:0 -16px 55px rgba(0,0,0,.24);overflow:hidden}
+.food-dialog::backdrop,.cart-dialog::backdrop{background:rgba(11,17,13,.48);backdrop-filter:blur(3px)}
+.food-dialog[open],.cart-dialog[open]{animation:sheet-rise .22s ease-out}
+@keyframes sheet-rise{from{transform:translateY(28px);opacity:.65}to{transform:translateY(0);opacity:1}}
+.dialog-close-row{position:absolute;top:9px;right:12px;z-index:3;margin:0}.dialog-close{width:35px;height:35px;border:1px solid var(--line);border-radius:50%;background:var(--paper);color:var(--ink);font-size:24px;line-height:1;cursor:pointer}
+.food-dialog-scroll{max-height:min(78dvh,720px);overflow:auto;overscroll-behavior:contain}
+.food-dialog-image{height:clamp(150px,30vh,230px);position:relative;display:grid;place-items:center;overflow:hidden;background:linear-gradient(145deg,var(--forest-soft),var(--theme-placeholder-end,var(--cream)))}
+.food-dialog-image>img:first-child{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.food-dialog-image .food-dialog-brand{width:60px;height:60px;object-fit:contain;opacity:.28}
+.food-dialog-image.has-photo .food-dialog-brand,.food-dialog-image.has-photo .food-dialog-image-fallback{display:none}
+.food-dialog-image-fallback{position:absolute;bottom:13px;right:17px;color:var(--gold);font:600 11px var(--serif);letter-spacing:.18em}
+.food-dialog-content{padding:18px 22px 22px}.food-dialog-category{display:flex;align-items:center;gap:8px;color:var(--gold-text,var(--gold));font-size:9px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.food-dialog-category img{width:24px;height:24px;object-fit:contain;border-radius:50%}
+.food-dialog-content h2{margin:10px 0 4px;color:var(--forest);font:600 clamp(26px,6vw,36px)/1.05 var(--serif)}
+.food-dialog-telugu{margin:0;color:var(--gold-text,var(--gold));font:500 13px/1.8 "Noto Sans Telugu",sans-serif}
+.food-dialog-description{margin:12px 0 18px;color:var(--muted);font-size:12px;line-height:1.75}
+.food-dialog-bottom{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:14px;border-top:1px solid var(--line)}
+.food-dialog-bottom>strong{color:var(--red);font:600 27px var(--serif)}
+.dialog-add,.cart-whatsapp{min-height:42px;padding:0 17px;border:0;border-radius:999px;background:var(--forest);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;text-decoration:none;cursor:pointer}
+.cart-dialog{padding:20px}.cart-dialog-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.cart-dialog-head .eyebrow{margin:0;color:var(--gold);font-size:8px;letter-spacing:.13em}.cart-dialog-head h2{margin:5px 0 0;color:var(--forest);font:600 31px var(--serif)}
+.cart-lines{max-height:43dvh;overflow:auto}.cart-line{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.cart-line-copy{min-width:0;display:flex;flex-direction:column;gap:3px}.cart-line-copy strong{color:var(--ink);font-size:12px}
+.cart-line-copy small{color:var(--muted);font:10px "Noto Sans Telugu",sans-serif}.cart-line-copy span{color:var(--muted);font-size:9px}
+.cart-quantity{display:flex;align-items:center;gap:10px;flex:none}.cart-quantity button{width:29px;height:29px;border:1px solid var(--line);border-radius:50%;background:var(--forest-soft);color:var(--forest);font-size:17px;cursor:pointer}
+.cart-quantity b{min-width:12px;text-align:center;font-size:12px}.cart-empty{padding:28px 10px;text-align:center;color:var(--muted)}
+.cart-empty>span{color:var(--gold);font:36px var(--serif)}.cart-empty h3{color:var(--forest);font:600 24px var(--serif);margin:8px 0}.cart-empty p{font-size:11px}
+.cart-dialog-foot{padding-top:13px}.cart-dialog-foot p{color:var(--muted);font-size:9px;line-height:1.6}.cart-whatsapp{background:#18884a}
+.signature-product-card{position:relative;overflow:hidden}.signature-card-open{width:100%;height:100%;padding:0 0 42px;display:flex;flex-direction:column;border:0;background:transparent;color:inherit;text-align:left;cursor:pointer}
+.signature-image-frame{height:clamp(120px,16vw,190px);position:relative;overflow:hidden;background:linear-gradient(145deg,var(--forest-soft),var(--theme-placeholder-end,var(--cream)))}
+.signature-image-frame img{width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .2s}.signature-image-frame img.is-loaded{opacity:1}
+.signature-image-fallback{position:absolute;inset:0;display:grid;place-items:center;color:var(--gold);font:600 28px var(--serif);background:linear-gradient(145deg,var(--forest-soft),var(--theme-placeholder-end,var(--cream)))}
+.signature-image-frame img.is-loaded~.signature-image-fallback{opacity:0}
+.signature-image-index{position:absolute;left:10px;bottom:9px;color:#fff;font:500 20px var(--serif);text-shadow:0 1px 5px #000}
+.signature-product-card .signature-card-topline{margin:0 13px;padding-top:12px}.signature-product-card .signature-card-content{padding:13px 13px 8px}
+.signature-product-card .signature-card-bottom{margin:0 13px;padding:11px 0 0}.signature-product-card .signature-card-content h3{font-size:clamp(18px,2vw,25px)}
+.signature-add{right:12px;bottom:10px}.signature-placeholder-card{opacity:.78;border:1px dashed var(--line);padding:12px}
+.signature-placeholder-image{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.signature-placeholder-image span{color:var(--gold);font:600 28px var(--serif)}.signature-placeholder-image small{color:var(--muted);font-size:7px;letter-spacing:.14em}
+@media(max-width:700px){
+ .quick-contact-strip{width:calc(100% - 18px);gap:6px;margin:9px auto}.quick-contact{min-height:48px;padding:6px 7px;grid-template-columns:25px minmax(0,1fr);column-gap:6px;border-radius:10px}
+ .quick-contact>span{width:24px;height:24px;font-size:15px}.quick-contact b{font-size:9px}.quick-contact small{font-size:7px}
+ .cat-rail{min-height:48px}.category-chip{min-height:40px;padding:5px 10px}.category-chip span{font-size:8px}.category-chip small{font-size:7px}
+ .menu-item-open{min-height:82px;padding:8px 31px 8px 7px}.menu-item-name-wrap h3{font-size:clamp(9px,2.7vw,11px)}.menu-item-telugu{font-size:8px}
+ .add-to-cart{width:25px;height:25px;right:5px;bottom:5px;font-size:19px}
+ .food-dialog,.cart-dialog{width:100%;max-height:78dvh;border-radius:20px 20px 0 0}.food-dialog-scroll{max-height:78dvh}.food-dialog-content{padding:15px 17px 20px}
+ .signature-image-frame{height:clamp(112px,35vw,165px)}.signature-product-card .signature-card-content h3{font-size:clamp(16px,4.7vw,21px)}
+ .cart-fab{right:11px;bottom:11px;min-height:45px}
+}
+@media(max-width:370px){
+ .quick-contact{grid-template-columns:1fr;justify-items:center;text-align:center;gap:2px;padding:5px 3px}.quick-contact>span{grid-row:auto;width:21px;height:21px;font-size:13px}.quick-contact small{font-size:6px}
+ .menu-item-open{padding-right:28px}.menu-item-name-wrap h3{font-size:9px}.menu-price{font-size:11px}.menu-item-telugu{font-size:7.5px}
+ .signature-image-frame{height:110px}
+}
