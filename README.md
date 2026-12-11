@@ -75,3 +75,11 @@ The site now includes four coordinated themes: **Standard** (forest green and wa
 ## Current implementation audit
 
 See [IMPLEMENTATION_AUDIT.md](IMPLEMENTATION_AUDIT.md) for the code-review findings, pending owner-supplied content, and the mobile/desktop verification checklist. The audit distinguishes static code checks from browser-based visual QA; it does not claim that unperformed device testing has passed.
+
+
+## Brand identity assets
+
+- `assets/7-senses-wordmark.svg` is the primary typography-first wordmark used consistently in the header, homepage welcome area, footer, review page and dish-detail sheet.
+- `assets/7-senses-monogram.svg` is the compact browser favicon.
+- The previous `assets/dvr-7-senses-logo.webp` file is retained as a legacy source asset only; active page and script references have been removed. The new wordmark is the active identity.
+- The wordmark uses forest green and warm gold in light themes, and a high-contrast monochrome treatment in Dark theme.
