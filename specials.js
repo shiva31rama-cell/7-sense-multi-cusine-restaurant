@@ -14,6 +14,9 @@
       name:entry[0], telugu:entry[1], price:entry[2], type:entry[3]
     })));
   const text = (en, te) => language === "te" ? te : en;
+  const slug = (value) => String(value).toLowerCase()
+    .normalize("NFD").replace(/[\\u0300-\\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   function foodType(type) {
     if (type === "veg") return text("VEGETARIAN", "శాకాహారం");
     if (type === "nonveg") return text("NON-VEGETARIAN", "మాంసాహారం");
@@ -27,7 +30,7 @@
         ? '<span class="signature-price-unlisted">' + text("Not listed", "ధర లేదు") + '</span>'
         : '<strong>₹' + escapeHtml(item.price) + '</strong>';
       return `
-        <article class="signature-editorial-card">
+        <article class="signature-editorial-card" id="signature-${slug(item.name)}">
           <div class="signature-card-topline">
             <span class="signature-index">${String(index + 1).padStart(2, "0")}</span>
             <span class="signature-card-category">${escapeHtml(item.category)}</span>
