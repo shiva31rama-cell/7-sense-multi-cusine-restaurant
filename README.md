@@ -82,4 +82,4 @@ See [IMPLEMENTATION_AUDIT.md](IMPLEMENTATION_AUDIT.md) for the code-review findi
 
 - The only active brand image is `assets/7-senses-official-transparent.webp`, made from the official owner-supplied emblem with the white canvas removed and transparency retained.
 - The same transparent asset is used for the favicon, headers, homepage, footer, review page and dish-detail sheet. No alternate invented wordmark or monogram is used.
-- The homepage tagline “RELISH THE TASTE OF INDIA” and its divider have been permanently removed from the page markup and shared styles.
+- The unwanted homepage tagline and its divider have been permanently removed from the page markup and shared styles.
