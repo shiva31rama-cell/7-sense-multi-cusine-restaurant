@@ -83,3 +83,14 @@ See [IMPLEMENTATION_AUDIT.md](IMPLEMENTATION_AUDIT.md) for the code-review findi
 - The only active brand image is `assets/7-senses-official-transparent.webp`, made from the official owner-supplied emblem with the white canvas removed and transparency retained.
 - The same transparent asset is used for the favicon, headers, homepage, footer, review page and dish-detail sheet. No alternate invented wordmark or monogram is used.
 - The unwanted homepage tagline and its divider have been permanently removed from the page markup and shared styles.
+
+
+## Site-wide brand lockup correction
+
+- The official transparent utensil emblem is now a separate image element, followed by a separate HTML wordmark: `7 SENSES` and `MULTI CUISINE RESTAURANT`.
+- Applied consistently to the homepage, menu page, signature dishes page, footer invitation, footer identity and review landing page.
+- The homepage hero now uses a medium circular emblem beside the full brand name; the main welcome heading and its existing bilingual welcome copy and buttons remain in place.
+- The menu page's own `THE 7 SENSES COLLECTIONS` and `Explore Our Menu` layout remains separate from the homepage identity.
+- Added narrow-screen sizing rules for 370px and 340px widths and explicit theme overrides so the emblem stays transparent and the HTML wordmark stays readable in Standard, Dark, Saffron and Ocean themes.
+- Verification performed: all eight JavaScript files pass syntax parsing; CSS braces balance; all four HTML pages reference the official emblem and the intended wordmark markup; obsolete logo asset references are absent from page HTML.
+- A live browser screenshot pass was not available during this repository update, so final visual verification on actual mobile and desktop browsers remains outstanding.
