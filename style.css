@@ -521,3 +521,43 @@ img{display:block;max-width:100%}
  .header-actions { gap:2px; }
 }
 @media(max-width:340px) { .site-brand .brand-wordmark-header { width:100px; } }
+
+/* Homepage signature tagline: clearer scale and a balanced divider on narrow screens. */
+.welcome-note {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:clamp(8px,1.2vw,13px);
+  width:100%;
+  max-width:100%;
+  margin:22px auto 0;
+  padding-inline:4px;
+  font-size:clamp(.58rem,.52rem + .28vw,.68rem);
+  line-height:1.45;
+  letter-spacing:.12em;
+  text-align:center;
+  color:var(--gold-text);
+  font-weight:700;
+  text-wrap:balance;
+}
+.welcome-note span {
+  display:block;
+  flex:0 0 clamp(20px,2.4vw,30px);
+  width:auto;
+  height:1px;
+  background:var(--gold);
+}
+@media(max-width:370px) {
+  .welcome-note {
+    gap:8px;
+    margin-top:19px;
+    font-size:clamp(.55rem,3.45vw,.61rem);
+    letter-spacing:.105em;
+    padding-inline:0;
+  }
+  .welcome-note span { flex-basis:20px; }
+}
+@media(max-width:280px) {
+  .welcome-note { gap:6px; letter-spacing:.08em; }
+  .welcome-note span { flex-basis:14px; }
+}
