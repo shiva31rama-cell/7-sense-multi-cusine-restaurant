@@ -90,3 +90,14 @@ This repository is a responsive static website, not a native Android/iOS applica
 - Six remaining signature dish names, categories, Telugu names, prices and owner-approved photos/descriptions are pending.
 - Confirm that +91 95425 11117 is the restaurant's official WhatsApp-enabled number before publication.
 - The cart is a menu-selection/enquiry aid, not a confirmed order, payment or kitchen ticketing system.
+
+
+## Brand identity replacement
+
+- Added `assets/7-senses-wordmark.svg` as the active typography-first logo: a gold numeral 7, forest-green SENSES lettering, restrained gold underline and a clear MULTI CUISINE RESTAURANT descriptor.
+- Added `assets/7-senses-monogram.svg` for the browser favicon.
+- Replaced old emblem usage in the homepage header/hero/footer, menu header/footer, signature header/footer, review page and dish-detail sheet.
+- The category marker in the dish sheet is now a compact 7S typographic mark instead of the old circular logo.
+- Added responsive sizing, a restrained hover/entry motion and reduced-motion support. Dark theme receives a high-contrast monochrome wordmark; standard, saffron and ocean retain the forest-green/gold identity.
+- The former `assets/dvr-7-senses-logo.webp` file remains in the repository as an unused legacy asset. No active HTML or JavaScript references point to it.
+- SVG XML, all active JavaScript syntax, and combined CSS brace balance were checked. A local raster preview of the SVG was rendered to inspect numeral/word spacing. Full browser screenshots/device QA were not run.
