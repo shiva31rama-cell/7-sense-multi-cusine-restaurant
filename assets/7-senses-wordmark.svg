@@ -1,8 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
-<title id="title">7 Senses</title><desc id="desc">7 Senses Multi Cuisine Restaurant</desc>
-<g>
-<text x="150" y="142" font-family="'Cormorant Garamond', Georgia, serif" font-size="164" font-weight="600" fill="#b99557">7</text>
-<text x="575" y="142" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="164" font-weight="600" letter-spacing="2" fill="#203b2b">SENSES</text>
-<path d="M174 171 Q500 207 826 171" fill="none" stroke="#b99557" stroke-width="5" stroke-linecap="round"/>
-<text x="500" y="237" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="34" font-weight="600" letter-spacing="11" fill="#203b2b">MULTI CUISINE RESTAURANT</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">7 Senses</title>
+<desc id="desc">7 Senses Multi Cuisine Restaurant — geometric 7S brand symbol and colorful wordmark.</desc>
+<defs>
+  <linearGradient id="sense" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#183d31"/>
+    <stop offset=".58" stop-color="#276b5b"/>
+    <stop offset="1" stop-color="#a34f3d"/>
+  </linearGradient>
+  <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#d9b66b"/>
+    <stop offset="1" stop-color="#a97836"/>
+  </linearGradient>
+</defs>
+<path d="M150 20 L244 74 L244 226 L150 280 L56 226 L56 74 Z" fill="#203b2b"/>
+<path d="M150 31 L233 79 L233 221 L150 269 L67 221 L67 79 Z" fill="none" stroke="url(#mark)" stroke-width="4"/>
+<path d="M102 89 H196 L135 211" fill="none" stroke="#f7f0df" stroke-width="15" stroke-linecap="square" stroke-linejoin="miter"/>
+<path d="M161 145 C190 128 213 148 205 174 C198 197 160 204 127 188" fill="none" stroke="#d9b66b" stroke-width="13" stroke-linecap="round"/>
+<path d="M83 58 L94 69 M217 58 L206 69 M83 242 L94 231 M217 242 L206 231" stroke="#c86e51" stroke-width="7" stroke-linecap="round"/>
+<text x="418" y="154" font-family="'Cormorant Garamond', Georgia, serif" font-size="154" font-weight="700" letter-spacing="8" fill="url(#sense)">SENSES</text>
+<text x="286" y="153" font-family="'Cormorant Garamond', Georgia, serif" font-size="158" font-weight="700" fill="#b99557">7</text>
+<path d="M418 185 H1065" stroke="#d2b16c" stroke-width="3"/>
+<path d="M418 185 H489" stroke="#c86e51" stroke-width="5"/>
+<circle cx="1082" cy="185" r="5" fill="#c86e51"/>
+<text x="418" y="239" font-family="Outfit, Arial, sans-serif" font-size="37" font-weight="700" letter-spacing="9" fill="#425c4d">MULTI CUISINE RESTAURANT</text>
+</svg>
