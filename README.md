@@ -83,3 +83,8 @@ See [IMPLEMENTATION_AUDIT.md](IMPLEMENTATION_AUDIT.md) for the code-review findi
 - `assets/7-senses-monogram.svg` is the compact browser favicon.
 - The previous `assets/dvr-7-senses-logo.webp` file is retained as a legacy source asset only; active page and script references have been removed. The new wordmark is the active identity.
 - The wordmark uses forest green and warm gold in light themes, and a high-contrast monochrome treatment in Dark theme.
+
+
+### Updated 7 Senses identity
+
+The primary SVG now pairs a custom angular 7S monogram on the left with a larger multi-tone SENSES wordmark. Gold, forest green, muted teal and terracotta create a distinctive but restrained restaurant palette. The favicon uses the matching 7S emblem. Dark theme keeps the brand colours on a warm light backing for contrast.
