@@ -320,3 +320,19 @@ html[data-theme] .signature-card-price strong { color:var(--red); }
  .signature-card-content h3 { font-size:17px; }
  .signature-card-category { font-size:5px; }
 }
+
+/* Keep the editorial display type in control of the legacy theme heading rule. */
+html[data-theme] .specials-editorial-hero h1 {
+  font:500 clamp(58px,8.2vw,104px)/.82 var(--serif);
+  letter-spacing:-.045em;
+}
+@media(max-width:700px) {
+  html[data-theme] .specials-editorial-hero h1 {
+    margin:18px 0 14px;
+    font-size:clamp(47px,13vw,67px);
+    line-height:.88;
+  }
+}
+@media(max-width:370px) {
+  html[data-theme] .specials-editorial-hero h1 { font-size:46px; }
+}
