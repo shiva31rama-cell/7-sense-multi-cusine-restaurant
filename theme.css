@@ -336,3 +336,11 @@ html[data-theme] .specials-editorial-hero h1 {
 @media(max-width:370px) {
   html[data-theme] .specials-editorial-hero h1 { font-size:46px; }
 }
+
+@media(max-width:700px) {
+  .specials-grid { grid-template-columns:minmax(0,1fr); gap:0; }
+  .signature-editorial-card { min-height:190px; padding:17px 2px 15px; }
+  .signature-card-content h3 { font-size:clamp(23px,6vw,29px); }
+  .signature-card-telugu { font-size:11px; }
+}
+.signature-editorial-card { scroll-margin-top:110px; }
