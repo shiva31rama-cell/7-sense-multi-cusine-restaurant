@@ -454,3 +454,46 @@ html[data-theme] .review-brand-lockup .brand-emblem-review {
 @media(max-width:340px) {
  html[data-theme] .site-brand .brand-emblem-header { width:32px;height:32px; }
 }
+
+/* Owner-uploaded original 7 Senses crest: circular display crop, artwork unchanged. */
+.brand-emblem {
+  display:block;
+  object-fit:cover!important;
+  object-position:center;
+  background:#111!important;
+  border:1px solid #c9b77d!important;
+  border-radius:50%!important;
+  padding:0!important;
+  box-shadow:0 3px 10px rgba(20,24,18,.16)!important;
+  filter:none!important;
+}
+html[data-theme] .site-brand img.brand-emblem-header {
+  width:43px;height:43px;max-width:none;max-height:none;
+  object-fit:cover!important;background:#111!important;
+  border:1px solid #c9b77d!important;border-radius:50%!important;
+  padding:0!important;box-shadow:0 2px 8px rgba(20,24,18,.18)!important;
+}
+html[data-theme] .site-brand img.brand-emblem-footer {
+  width:48px;height:48px;max-width:none;max-height:none;
+  object-fit:cover!important;background:#111!important;
+  border:1px solid #c9b77d!important;border-radius:50%!important;
+  padding:0!important;box-shadow:0 2px 8px rgba(20,24,18,.18)!important;
+}
+html[data-theme] .welcome-brand-lockup img.brand-emblem-hero,
+html[data-theme] .footer-invite-brand img.brand-emblem-invite,
+html[data-theme] .review-brand-lockup img.brand-emblem-review,
+html[data-theme] .menu-intro-brand img.brand-emblem-menu {
+  object-fit:cover!important;background:#111!important;
+  border:1px solid #c9b77d!important;border-radius:50%!important;
+  padding:0!important;box-shadow:0 3px 10px rgba(20,24,18,.16)!important;
+}
+html[data-theme] .menu-intro-brand img.brand-emblem-menu { width:48px;height:48px; }
+html[data-theme] .food-dialog-image img.food-dialog-brand {
+  width:86px;height:86px;max-width:62%;max-height:none;
+  object-fit:cover!important;background:#111!important;
+  border:1px solid #c9b77d!important;border-radius:50%!important;
+  padding:0!important;box-shadow:0 3px 12px rgba(0,0,0,.2)!important;opacity:1;
+}
+@media(max-width:700px) { html[data-theme] .site-brand img.brand-emblem-header { width:39px;height:39px; } }
+@media(max-width:370px) { html[data-theme] .site-brand img.brand-emblem-header { width:36px;height:36px; } }
+@media(max-width:340px) { html[data-theme] .site-brand img.brand-emblem-header { width:32px;height:32px; } }
