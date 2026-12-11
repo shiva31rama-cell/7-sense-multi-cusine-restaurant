@@ -108,6 +108,6 @@ This repository is a responsive static website, not a native Android/iOS applica
 - Added `assets/7-senses-official-transparent.webp`, a transparent-background version of the supplied emblem. The white canvas outside the circular logo was removed while preserving the gold outer ring and original artwork.
 - Updated every active logo placement and favicon to use this one asset: homepage, menu, signature dishes, review page, footer and dish-detail popup.
 - Removed the old invented SVG wordmark, monogram and previous logo asset from the repository.
-- Removed “RELISH THE TASTE OF INDIA” and its divider from homepage HTML, shared CSS and theme selectors.
+- Removed the unwanted homepage tagline and its divider from homepage HTML, shared CSS and theme selectors.
 - Preserved the four themes and menu/cart code. Logo sizing is responsive and does not add an opaque theme-specific background.
 - Image transparency was checked locally; JavaScript syntax and CSS brace balance were checked. Browser screenshot QA was not performed.
