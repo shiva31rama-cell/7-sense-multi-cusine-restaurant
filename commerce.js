@@ -22,7 +22,7 @@ const describe=(name,category)=>{
  return "A restaurant-style preparation from the "+category+" selection, presented in the style indicated by its name.";
 };
 document.body.insertAdjacentHTML("beforeend",`
-<button class="cart-fab" id="cartFab" type="button" aria-haspopup="dialog" aria-controls="cartDialog"><span aria-hidden="true">♧</span><span>${t("Cart","కార్ట్")}</span><b id="cartCount">0</b></button>
+<button class="cart-fab" id="cartFab" type="button" aria-haspopup="dialog" aria-controls="cartDialog"><span aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19"><path d="M4 5h2l2.1 10.1a2 2 0 0 0 2 1.6h7.5a2 2 0 0 0 1.9-1.4L21 9H7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1.2" fill="currentColor"/><circle cx="18" cy="20" r="1.2" fill="currentColor"/></svg></span><span>${t("Cart","కార్ట్")}</span><b id="cartCount">0</b></button>
 <dialog class="food-dialog" id="foodDialog" aria-labelledby="foodDialogTitle">
  <form method="dialog" class="dialog-close-row"><button class="dialog-close" aria-label="Close details">×</button></form>
  <div class="food-dialog-scroll"><div class="food-dialog-image"><img id="foodDialogImage" alt="" hidden><img class="food-dialog-brand" src="assets/dvr-7-senses-logo.webp" alt="7 Senses logo"><span class="food-dialog-image-fallback">7 SENSES</span></div>
