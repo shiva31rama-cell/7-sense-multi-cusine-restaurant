@@ -410,3 +410,15 @@ html[data-theme="dark"] .menu-intro h1 .menu-title-copy {
   background-image:linear-gradient(100deg,#f0dfb7 0%,#b9d1ae 55%,#e6a47c 100%);
   -webkit-background-clip:text;background-clip:text;color:transparent;
 }
+
+
+/* Keep the original transparent emblem and real HTML wordmark intact in every palette. */
+.brand-emblem { filter:none !important;background:transparent !important;box-shadow:none !important;border:0 !important; }
+html[data-theme="dark"] .brand-emblem { filter:none !important; }
+html[data-theme] .brand-name-lockup strong { color:var(--forest) !important; }
+html[data-theme] .brand-name-lockup small { color:var(--gold-text) !important; }
+html[data-theme="dark"] .brand-emblem-header,
+html[data-theme="dark"] .brand-emblem-footer,
+html[data-theme="dark"] .brand-emblem-hero,
+html[data-theme="dark"] .brand-emblem-invite,
+html[data-theme="dark"] .brand-emblem-review { background:transparent !important; }
