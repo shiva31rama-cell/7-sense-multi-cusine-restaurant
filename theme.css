@@ -367,3 +367,10 @@ html[data-theme] .signature-placeholder-card{background:var(--paper)}
 html[data-theme] .header-icon[href*="instagram.com"] { color:#a13c72;background:#fff0f5;border-color:#edcbd9; }
 html[data-theme] .header-icon[href*="wa.me"] { color:#168647;background:#eaf7ee;border-color:#cbe9d3; }
 html[data-theme] .header-icon[href^="tel:"] { color:#376eae;background:#edf3fc;border-color:#d6e2f3; }
+
+/* Wordmark contrast across the four site themes. */
+html[data-theme="dark"] .brand-wordmark { filter:brightness(0) invert(1); }
+html[data-theme="dark"] .welcome-wordmark-wrap { border-color:var(--line); }
+html[data-theme="dark"] .food-dialog-image .food-dialog-brand { filter:brightness(0) invert(1); }
+html[data-theme="dark"] .site-brand .brand-wordmark-header,
+html[data-theme="dark"] .site-brand .brand-wordmark-footer { background:transparent; border:0; box-shadow:none; }
