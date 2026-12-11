@@ -670,3 +670,137 @@ img{display:block;max-width:100%}
 @media(prefers-reduced-motion:reduce) {
   .menu-title-icon,.menu-intro-brand { transition:none; }
 }
+
+
+/* Unified restaurant identity: emblem image first, separate readable wordmark second. */
+.site-brand {
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+  flex:0 1 auto;
+  min-width:0;
+  gap:8px;
+  text-decoration:none;
+}
+.brand-emblem {
+  display:block;
+  flex:none;
+  object-fit:contain;
+  background:transparent;
+  border:0;
+  border-radius:0;
+  padding:0;
+  box-shadow:none;
+}
+.brand-emblem-header { width:43px;height:43px; }
+.brand-name-lockup {
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:center;
+  min-width:0;
+  gap:3px;
+  white-space:nowrap;
+}
+.brand-name-lockup strong {
+  display:block;
+  color:var(--forest);
+  font:700 21px/.98 var(--serif);
+  letter-spacing:.14em;
+}
+.brand-name-lockup small {
+  display:block;
+  color:var(--gold-text);
+  font:700 7px/1.3 var(--sans);
+  letter-spacing:.13em;
+}
+.site-brand:hover .brand-emblem { transform:translateY(-1px); }
+.site-brand .brand-emblem { transition:transform .2s ease; }
+.welcome-brand-lockup {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:15px;
+  width:max-content;
+  max-width:100%;
+  margin:0 auto 22px;
+  padding:0;
+  background:transparent;
+  border:0;
+  animation:brand-arrive .55s ease both;
+}
+.brand-emblem-hero { width:112px;height:112px; }
+.welcome-brand-lockup .brand-name-lockup strong { font-size:clamp(25px,4vw,34px);letter-spacing:.15em; }
+.welcome-brand-lockup .brand-name-lockup small { font-size:8px;letter-spacing:.16em; }
+.footer-invite-brand {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  width:max-content;
+  max-width:100%;
+  margin:0 auto 15px;
+}
+.brand-emblem-invite { width:62px;height:62px; }
+.footer-invite-brand .brand-name-lockup strong { font-size:20px; }
+.site-brand .brand-emblem-footer { width:48px;height:48px; }
+.footer-brand .brand-name-lockup strong { font-size:18px; }
+.review-brand-lockup {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  margin:0 auto 18px;
+}
+.brand-emblem-review { width:82px;height:82px; }
+.review-brand-lockup .brand-name-lockup strong { font-size:25px; }
+.review-brand-lockup .brand-name-lockup small { font-size:7px; }
+@media(max-width:700px) {
+  .site-header { gap:5px; padding-inline:10px; }
+  .site-brand { gap:6px; }
+  .brand-emblem-header { width:39px;height:39px; }
+  .brand-name-lockup strong { font-size:18px;letter-spacing:.12em; }
+  .brand-name-lockup small { font-size:6px;letter-spacing:.1em; }
+  .welcome-hero { padding:27px 13px 36px; }
+  .welcome-brand-lockup { gap:11px;margin-bottom:19px; }
+  .brand-emblem-hero { width:92px;height:92px; }
+  .welcome-brand-lockup .brand-name-lockup strong { font-size:27px; }
+  .welcome-brand-lockup .brand-name-lockup small { font-size:7px; }
+  .brand-emblem-invite { width:54px;height:54px; }
+  .footer-invite-brand .brand-name-lockup strong { font-size:18px; }
+  .site-brand .brand-emblem-footer { width:43px;height:43px; }
+  .footer-brand .brand-name-lockup strong { font-size:16px; }
+}
+@media(max-width:370px) {
+  .site-header { padding-inline:7px;gap:3px; }
+  .site-brand { gap:5px; }
+  .brand-emblem-header { width:34px;height:34px; }
+  .brand-name-lockup { gap:2px; }
+  .brand-name-lockup strong { font-size:15px;letter-spacing:.105em; }
+  .brand-name-lockup small { font-size:5px;letter-spacing:.075em; }
+  .header-actions { gap:2px; }
+  .header-icon { width:24px;height:24px; }
+  .header-icon svg { width:13px;height:13px; }
+  .theme-picker>summary { width:24px;height:24px; }
+  .language-toggle { min-width:34px;height:27px;padding:0 3px;font-size:7px; }
+  .nav-toggle { width:27px;height:27px;font-size:14px; }
+  .welcome-brand-lockup { gap:9px;margin-bottom:17px; }
+  .brand-emblem-hero { width:82px;height:82px; }
+  .welcome-brand-lockup .brand-name-lockup strong { font-size:24px; }
+  .welcome-brand-lockup .brand-name-lockup small { font-size:6px;letter-spacing:.07em; }
+}
+@media(max-width:330px) {
+  .brand-emblem-header { width:31px;height:31px; }
+  .brand-name-lockup strong { font-size:14px; }
+  .brand-name-lockup small { font-size:4.5px; }
+  .header-icon { width:22px;height:22px; }
+  .language-toggle { min-width:31px; }
+  .nav-toggle { width:25px;height:25px; }
+  .welcome-brand-lockup { gap:7px; }
+  .brand-emblem-hero { width:76px;height:76px; }
+  .welcome-brand-lockup .brand-name-lockup strong { font-size:22px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .welcome-brand-lockup { animation:none; }
+  .site-brand .brand-emblem { transition:none; }
+}
