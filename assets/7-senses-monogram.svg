@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
-<title id="title">7 Senses</title><desc id="desc">Geometric 7S restaurant monogram.</desc>
-<path d="M64 5 L116 35 L116 93 L64 123 L12 93 L12 35 Z" fill="#203b2b"/>
-<path d="M64 12 L109 38 L109 90 L64 116 L19 90 L19 38 Z" fill="none" stroke="#d9b66b" stroke-width="2.5"/>
-<path d="M38 42 H84 L54 92" fill="none" stroke="#fff9eb" stroke-width="7" stroke-linecap="square"/>
-<path d="M67 65 C84 56 96 68 91 80 C86 91 65 95 48 87" fill="none" stroke="#d9b66b" stroke-width="6" stroke-linecap="round"/>
-<path d="M25 27 L31 33 M103 27 L97 33 M25 101 L31 95 M103 101 L97 95" stroke="#c86e51" stroke-width="3" stroke-linecap="round"/>
-</svg>
