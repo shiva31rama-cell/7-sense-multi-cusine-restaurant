@@ -491,3 +491,33 @@ img{display:block;max-width:100%}
 @media(max-width:700px){.quick-contact>span svg{width:15px;height:15px}}
 @media(max-width:370px){.quick-contact>span svg{width:14px;height:14px}}
 .cart-fab>span:first-child svg{display:block}
+
+/* Brand refresh: typography-first 7 Senses wordmark, replacing the old circular emblem. */
+.site-brand { display:flex; align-items:center; flex:none; min-width:0; text-decoration:none; }
+.site-brand .brand-wordmark-header { display:block; width:clamp(118px,14vw,174px); height:auto; max-height:48px; object-fit:contain; border:0; border-radius:0; padding:0; background:transparent; box-shadow:none; transition:transform .24s ease,opacity .24s ease; }
+.site-brand:hover .brand-wordmark-header { transform:translateY(-1px); opacity:.88; }
+.brand-wordmark { display:block; object-fit:contain; }
+.welcome-wordmark-wrap { width:min(430px,82vw); margin:0 auto 22px; padding:9px 12px 6px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); animation:brand-arrive .7s cubic-bezier(.2,.7,.2,1) both; }
+.brand-wordmark-hero { width:100%; height:auto; }
+.brand-wordmark-invite { width:min(270px,72vw); height:auto; margin:0 auto 16px; }
+.site-brand .brand-wordmark-footer { width:210px; max-width:100%; height:auto; border:0; border-radius:0; padding:0; background:transparent; box-shadow:none; }
+.footer-brand { max-width:230px; }
+.review-logo { width:min(270px,76vw); height:auto; max-height:82px; object-fit:contain; margin:0 auto 17px; }
+.food-dialog-image .food-dialog-brand { width:min(240px,68%); height:auto; max-height:72px; object-fit:contain; opacity:1; }
+.food-dialog-image.has-photo .food-dialog-brand { display:none; }
+.food-dialog-category .food-category-mark { width:27px;height:27px;display:grid;place-items:center;flex:none;border:1px solid var(--gold);border-radius:8px;background:var(--forest);color:var(--gold-light);font:600 12px/1 var(--serif);letter-spacing:-.04em; }
+@keyframes brand-arrive { from { opacity:0; transform:translateY(7px); } to { opacity:1; transform:translateY(0); } }
+@media (prefers-reduced-motion:reduce) { .welcome-wordmark-wrap { animation:none; } .site-brand .brand-wordmark-header { transition:none; } }
+@media(max-width:700px) {
+ .site-brand .brand-wordmark-header { width:clamp(112px,34vw,146px); max-height:40px; }
+ .welcome-wordmark-wrap { width:min(370px,88vw); margin-bottom:17px; padding:7px 8px 5px; }
+ .brand-wordmark-invite { width:min(235px,76vw); }
+ .site-brand .brand-wordmark-footer { width:185px; }
+ .review-logo { max-height:72px; }
+}
+@media(max-width:370px) {
+ .site-brand .brand-wordmark-header { width:108px; max-height:35px; }
+ .site-header { gap:4px; }
+ .header-actions { gap:2px; }
+}
+@media(max-width:340px) { .site-brand .brand-wordmark-header { width:100px; } }
