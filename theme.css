@@ -61,7 +61,6 @@ html[data-theme] .visit-card h3 { color:var(--forest); }
 html[data-theme] .site-brand small,
 html[data-theme] .eyebrow,
 html[data-theme] .text-link,
-html[data-theme] .welcome-note,
 html[data-theme] .jump-label,
 html[data-theme] .suggestion-heading,
 html[data-theme] .visit-card small,
@@ -392,4 +391,11 @@ html[data-theme="dark"] .welcome-wordmark-wrap {
   border-color:var(--line);
   border-radius:10px;
 }
+html[data-theme="dark"] .food-dialog-image .food-dialog-brand { filter:none; }
+
+/* The official transparent logo artwork is used unchanged in every theme. */
+.brand-wordmark { filter:none !important; }
+html[data-theme="dark"] .site-brand .brand-wordmark-header,
+html[data-theme="dark"] .site-brand .brand-wordmark-footer { background:transparent;border:0;border-radius:0;padding:0;box-shadow:none; }
+html[data-theme="dark"] .welcome-wordmark-wrap { background:transparent;border:0;border-radius:0; }
 html[data-theme="dark"] .food-dialog-image .food-dialog-brand { filter:none; }
