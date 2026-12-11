@@ -374,3 +374,22 @@ html[data-theme="dark"] .welcome-wordmark-wrap { border-color:var(--line); }
 html[data-theme="dark"] .food-dialog-image .food-dialog-brand { filter:brightness(0) invert(1); }
 html[data-theme="dark"] .site-brand .brand-wordmark-header,
 html[data-theme="dark"] .site-brand .brand-wordmark-footer { background:transparent; border:0; box-shadow:none; }
+
+/* Preserve the brand's gold/green/terracotta identity in dark mode. */
+html[data-theme="dark"] .brand-wordmark {
+  filter:none;
+}
+html[data-theme="dark"] .site-brand .brand-wordmark-header,
+html[data-theme="dark"] .site-brand .brand-wordmark-footer {
+  background:#f8f4e9;
+  border:0;
+  border-radius:7px;
+  padding:2px 5px;
+  box-shadow:0 2px 9px rgba(0,0,0,.16);
+}
+html[data-theme="dark"] .welcome-wordmark-wrap {
+  background:#f8f4e9;
+  border-color:var(--line);
+  border-radius:10px;
+}
+html[data-theme="dark"] .food-dialog-image .food-dialog-brand { filter:none; }
