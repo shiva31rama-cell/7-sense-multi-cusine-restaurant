@@ -57,11 +57,12 @@
     });
   }
   function renderRail(visibleGroups){
-    rail.innerHTML=visibleGroups.map(group=>'<button type="button" class="category-chip'+(group.id===activeId?" is-active":"")+'" data-category-id="'+escapeHtml(group.id)+'" aria-current="'+(group.id===activeId?"location":"false")+'"><span lang="en">'+escapeHtml(group.en)+'</span><small lang="te">'+escapeHtml(group.te)+'</small></button>').join("");
+    rail.innerHTML=visibleGroups.map(({group})=>'<button type="button" class="category-chip'+(group.id===activeId?" is-active":"")+'" data-category-id="'+escapeHtml(group.id)+'" aria-current="'+(group.id===activeId?"location":"false")+'"><span lang="en">'+escapeHtml(group.en)+'</span><small lang="te">'+escapeHtml(group.te)+'</small></button>').join("");
   }
   function renderItem(item){
     const tags=(item.special?'<span class="item-tag special">CHEF SPECIAL · చెఫ్ ప్రత్యేకం</span>':"")+(item.spicy?'<span class="item-tag spicy">♨ SPICY · కారం</span>':"");
-    return '<article class="menu-item" role="listitem" id="'+escapeHtml(item.domId)+'" tabindex="-1"><div class="menu-item-top"><div class="menu-item-name-wrap">'+foodMark(item.type)+'<h3 lang="en">'+escapeHtml(item.name)+'</h3></div><strong class="menu-price">'+priceLabel(item.price)+'</strong></div><p class="menu-item-telugu" lang="te">'+escapeHtml(item.telugu)+'</p>'+(tags?'<div class="menu-item-tags">'+tags+'</div>':"")+'</article>';
+    const attrs=' data-dish-id="'+escapeHtml(item.domId)+'" data-dish-name="'+escapeHtml(item.name)+'" data-dish-te="'+escapeHtml(item.telugu)+'" data-dish-price="'+escapeHtml(item.price)+'" data-dish-type="'+escapeHtml(item.type)+'" data-dish-category="'+escapeHtml(item.group.en)+'" data-dish-category-te="'+escapeHtml(item.group.te)+'" data-dish-image="'+escapeHtml(slug(item.name))+'"';
+    return '<article class="menu-item" role="listitem" id="'+escapeHtml(item.domId)+'"><button type="button" class="menu-item-open" data-open-dish'+attrs+' aria-label="'+escapeHtml(t("View details for ","వివరాలు చూడండి: ")+item.name)+'"><div class="menu-item-top"><div class="menu-item-name-wrap">'+foodMark(item.type)+'<h3 lang="en">'+escapeHtml(item.name)+'</h3></div><strong class="menu-price">'+priceLabel(item.price)+'</strong></div><p class="menu-item-telugu" lang="te">'+escapeHtml(item.telugu)+'</p>'+(tags?'<div class="menu-item-tags">'+tags+'</div>':"")+'</button><button type="button" class="add-to-cart" data-cart-add'+attrs+' aria-label="'+escapeHtml(t("Add ","జోడించండి ")+item.name+" "+t("to cart","కార్ట్‌కు"))+'">+</button></article>';
   }
   function splitInTwo(rows){
     const mid=Math.ceil(rows.length/2);
@@ -121,8 +122,9 @@
   }
   function updateChipPosition(id){
     const chip=rail.querySelector('[data-category-id="'+CSS.escape(id)+'"]');if(!chip)return;
-    const left=Math.max(0,chip.offsetLeft-rail.clientWidth/2+chip.clientWidth/2);
-    rail.scrollTo({left,behavior:"smooth"});
+    const railRect=rail.getBoundingClientRect(),chipRect=chip.getBoundingClientRect();
+    const left=rail.scrollLeft+(chipRect.left-railRect.left)-(rail.clientWidth-chip.clientWidth)/2;
+    rail.scrollTo({left:Math.max(0,left),behavior:"smooth"});
   }
   function updateActiveCategory(){
     const sections=Array.from(host.querySelectorAll("[data-menu-category]"));if(!sections.length)return;
