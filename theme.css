@@ -399,3 +399,14 @@ html[data-theme="dark"] .site-brand .brand-wordmark-header,
 html[data-theme="dark"] .site-brand .brand-wordmark-footer { background:transparent;border:0;border-radius:0;padding:0;box-shadow:none; }
 html[data-theme="dark"] .welcome-wordmark-wrap { background:transparent;border:0;border-radius:0; }
 html[data-theme="dark"] .food-dialog-image .food-dialog-brand { filter:none; }
+
+
+/* Menu hero remains readable in each of the four theme palettes. */
+html[data-theme="dark"] .menu-intro { background:linear-gradient(180deg,#18231d,#202d24); }
+html[data-theme="dark"] .menu-intro-brand { background:rgba(255,255,255,.06);border-color:rgba(213,181,110,.45); }
+html[data-theme="dark"] .menu-brand-tag strong { color:#f1e5c7; }
+html[data-theme="dark"] .menu-brand-tag small { color:#d7b979; }
+html[data-theme="dark"] .menu-intro h1 .menu-title-copy {
+  background-image:linear-gradient(100deg,#f0dfb7 0%,#b9d1ae 55%,#e6a47c 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
