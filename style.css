@@ -862,3 +862,65 @@ img{display:block;max-width:100%}
 @media(max-width:330px) {
   .brand-name-lockup small { font-size:4.8px;letter-spacing:.055em; }
 }
+
+
+/* Signature 7 SENSES wordmark: oversized gold numeral, refined serif name. */
+.brand-name-lockup .brand-title,
+.menu-brand-tag .brand-title {
+  display:inline-flex;
+  align-items:baseline;
+  gap:.10em;
+  font-family:"Cormorant Garamond",Georgia,serif;
+  font-weight:700;
+  font-style:normal;
+  letter-spacing:0;
+  line-height:.92;
+  white-space:nowrap;
+}
+.brand-name-lockup .brand-seven,
+.menu-brand-tag .brand-seven {
+  display:inline-block;
+  color:#C28A36!important;
+  font-family:"Cormorant Garamond",Georgia,serif;
+  font-size:1.34em;
+  font-weight:700;
+  font-style:italic;
+  line-height:.8;
+  letter-spacing:-.045em;
+  text-shadow:0 1px 0 rgba(128,83,28,.12);
+}
+.brand-name-lockup .brand-senses,
+.menu-brand-tag .brand-senses {
+  display:inline-block;
+  color:var(--forest)!important;
+  font-family:"Cormorant Garamond",Georgia,serif;
+  font-size:.91em;
+  font-weight:700;
+  font-style:normal;
+  letter-spacing:.105em;
+  line-height:1;
+}
+.brand-name-lockup small,
+.menu-brand-tag small {
+  display:block;
+  margin-top:2px;
+  font-family:"Outfit",Arial,sans-serif;
+  font-size:6.5px;
+  font-weight:700;
+  letter-spacing:.12em;
+  line-height:1.2;
+}
+@media(max-width:700px) {
+  .brand-name-lockup .brand-seven { font-size:1.32em; }
+  .brand-name-lockup .brand-senses { font-size:.90em;letter-spacing:.095em; }
+  .brand-name-lockup small { font-size:6px;letter-spacing:.09em; }
+}
+@media(max-width:370px) {
+  .brand-name-lockup .brand-seven { font-size:1.30em; }
+  .brand-name-lockup .brand-senses { font-size:.88em;letter-spacing:.085em; }
+  .brand-name-lockup small { font-size:5.2px;letter-spacing:.065em; }
+}
+@media(max-width:330px) {
+  .brand-name-lockup .brand-senses { letter-spacing:.065em; }
+  .brand-name-lockup small { font-size:4.8px;letter-spacing:.05em; }
+}
