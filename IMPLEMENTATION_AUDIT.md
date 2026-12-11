@@ -101,3 +101,14 @@ This repository is a responsive static website, not a native Android/iOS applica
 - Removed the unwanted homepage tagline and its divider from homepage HTML, shared CSS and theme selectors.
 - Preserved the four themes and menu/cart code. Logo sizing is responsive and does not add an opaque theme-specific background.
 - Image transparency was checked locally; JavaScript syntax and CSS brace balance were checked. Browser screenshot QA was not performed.
+
+
+## Site-wide brand lockup correction
+
+- The official transparent utensil emblem is now a separate image element, followed by a separate HTML wordmark: `7 SENSES` and `MULTI CUISINE RESTAURANT`.
+- Applied consistently to the homepage, menu page, signature dishes page, footer invitation, footer identity and review landing page.
+- The homepage hero now uses a medium circular emblem beside the full brand name; the main welcome heading and its existing bilingual welcome copy and buttons remain in place.
+- The menu page's own `THE 7 SENSES COLLECTIONS` and `Explore Our Menu` layout remains separate from the homepage identity.
+- Added narrow-screen sizing rules for 370px and 340px widths and explicit theme overrides so the emblem stays transparent and the HTML wordmark stays readable in Standard, Dark, Saffron and Ocean themes.
+- Verification performed: all eight JavaScript files pass syntax parsing; CSS braces balance; all four HTML pages reference the official emblem and the intended wordmark markup; obsolete logo asset references are absent from page HTML.
+- A live browser screenshot pass was not available during this repository update, so final visual verification on actual mobile and desktop browsers remains outstanding.
