@@ -101,3 +101,13 @@ This repository is a responsive static website, not a native Android/iOS applica
 - Added responsive sizing, a restrained hover/entry motion and reduced-motion support. Dark theme receives a high-contrast monochrome wordmark; standard, saffron and ocean retain the forest-green/gold identity.
 - The former `assets/dvr-7-senses-logo.webp` file remains in the repository as an unused legacy asset. No active HTML or JavaScript references point to it.
 - SVG XML, all active JavaScript syntax, and combined CSS brace balance were checked. A local raster preview of the SVG was rendered to inspect numeral/word spacing. Full browser screenshots/device QA were not run.
+
+## Official logo and tagline cleanup
+
+- Replaced the invented wordmark and geometric 7S mark with the exact official owner-supplied emblem.
+- Added `assets/7-senses-official-transparent.webp`, a transparent-background version of the supplied emblem. The white canvas outside the circular logo was removed while preserving the gold outer ring and original artwork.
+- Updated every active logo placement and favicon to use this one asset: homepage, menu, signature dishes, review page, footer and dish-detail popup.
+- Removed the old invented SVG wordmark, monogram and previous logo asset from the repository.
+- Removed “RELISH THE TASTE OF INDIA” and its divider from homepage HTML, shared CSS and theme selectors.
+- Preserved the four themes and menu/cart code. Logo sizing is responsive and does not add an opaque theme-specific background.
+- Image transparency was checked locally; JavaScript syntax and CSS brace balance were checked. Browser screenshot QA was not performed.
