@@ -352,3 +352,18 @@ html[data-theme] .food-dialog-content h2,html[data-theme] .cart-dialog-head h2{c
 html[data-theme] .cart-line-copy strong{color:var(--ink)}
 html[data-theme] .cart-fab{background:var(--forest);color:#fff}
 html[data-theme] .signature-placeholder-card{background:var(--paper)}
+
+/* Keep two signature columns on every mobile width, as requested. */
+@media(max-width:700px) {
+ html[data-theme] .specials-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+ html[data-theme] .signature-product-card .signature-card-content h3 { overflow-wrap:anywhere; }
+}
+@media(max-width:370px) {
+ html[data-theme] .specials-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px; }
+ html[data-theme] .signature-product-card .signature-card-content { padding-inline:9px; }
+ html[data-theme] .signature-product-card .signature-card-topline,
+ html[data-theme] .signature-product-card .signature-card-bottom { margin-inline:9px; }
+}
+html[data-theme] .header-icon[href*="instagram.com"] { color:#a13c72;background:#fff0f5;border-color:#edcbd9; }
+html[data-theme] .header-icon[href*="wa.me"] { color:#168647;background:#eaf7ee;border-color:#cbe9d3; }
+html[data-theme] .header-icon[href^="tel:"] { color:#376eae;background:#edf3fc;border-color:#d6e2f3; }
