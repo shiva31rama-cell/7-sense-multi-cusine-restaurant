@@ -216,3 +216,107 @@ html[data-theme] .instagram-profile { background:var(--forest-soft); border-colo
   .site-header .header-icon[href*="instagram.com"] { display:none; }
   .header-actions { gap:2px; }
 }
+
+/* Signature dishes: restrained editorial treatment, not generic food-card UI. */
+html[data-theme] .specials-editorial-hero { position:relative; overflow:hidden; padding:clamp(48px,7vw,88px) 24px clamp(44px,6vw,72px); text-align:left; background:var(--paper); border-bottom:1px solid var(--line); }
+html[data-theme] .specials-editorial-hero::after { content:"7"; position:absolute; right:clamp(16px,8vw,130px); bottom:-.42em; font:600 clamp(220px,32vw,430px)/.8 var(--serif); color:var(--forest); opacity:.035; pointer-events:none; }
+.specials-hero-inner { position:relative; z-index:1; width:min(100%,1120px); margin:0 auto; display:grid; grid-template-columns:minmax(0,1fr) 190px; align-items:end; gap:48px; }
+.specials-hero-copy { max-width:760px; }
+.specials-hero-copy .eyebrow { display:flex; align-items:center; gap:11px; font-size:9px; letter-spacing:.19em; }
+.editorial-rule { width:30px; height:1px; background:var(--gold); flex:none; }
+.specials-editorial-hero h1 { margin:24px 0 18px; max-width:760px; color:var(--forest); font:500 clamp(58px,8.2vw,104px)/.82 var(--serif); letter-spacing:-.045em; text-wrap:balance; }
+.specials-editorial-hero h1 span { display:inline-block; }
+.specials-editorial-hero h1 .hero-period { color:var(--gold); }
+.specials-hero-lead { max-width:510px; margin:0; color:var(--muted); font-size:clamp(13px,1.35vw,15px); line-height:1.85; letter-spacing:.005em; }
+.specials-editorial-hero .specials-hero-te { margin:9px 0 0!important; color:var(--gold-text,var(--gold)); font:500 13px/1.9 "Noto Sans Telugu",sans-serif; }
+.specials-hero-index { min-height:210px; padding:21px 0 4px 25px; border-left:1px solid var(--line); display:flex; flex-direction:column; align-items:flex-start; justify-content:flex-end; }
+.index-overline,.index-caption,.index-foot { color:var(--muted); font-size:8px; font-weight:700; letter-spacing:.16em; }
+.specials-hero-index strong { margin:13px 0 0; color:var(--forest); font:500 82px/.8 var(--serif); letter-spacing:-.06em; }
+.index-caption { margin-top:12px; line-height:1.6; }
+.index-divider { width:34px; height:1px; margin:19px 0 12px; background:var(--gold); }
+.index-foot { font-size:7px; letter-spacing:.12em; }
+.specials-main { padding-top:clamp(36px,5vw,64px); }
+.specials-section-heading { display:flex; align-items:flex-end; justify-content:space-between; gap:25px; padding-bottom:23px; margin-bottom:25px; border-bottom:1px solid var(--line); }
+.specials-section-heading h2 { max-width:650px; margin:8px 0 6px; color:var(--forest); font:500 clamp(31px,4vw,47px)/1.02 var(--serif); letter-spacing:-.025em; }
+.specials-section-heading p:not(.eyebrow) { margin:0; color:var(--muted); font-size:11px; line-height:1.7; }
+.specials-section-heading .text-link { padding-bottom:4px; font-size:8px; letter-spacing:.12em; }
+.specials-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0 24px; border-top:1px solid var(--line); }
+.signature-editorial-card { min-width:0; min-height:255px; padding:20px 0 17px; display:flex; flex-direction:column; border-bottom:1px solid var(--line); background:transparent; color:var(--ink); transition:background .2s ease,transform .2s ease; }
+.signature-editorial-card:hover { background:color-mix(in srgb,var(--forest-soft) 48%,transparent); }
+.signature-card-topline { display:flex; align-items:center; gap:10px; min-height:24px; padding-bottom:12px; border-bottom:1px solid var(--line); }
+.signature-index { color:var(--gold); font:500 19px/1 var(--serif); letter-spacing:-.03em; }
+.signature-card-category { color:var(--muted); font-size:7px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; }
+.signature-card-mark { margin-left:auto; color:var(--gold); font:600 12px/1 var(--serif); letter-spacing:.08em; }
+.signature-card-content { padding:21px 0 18px; }
+.signature-card-kicker { margin:0 0 10px; color:var(--gold); font-size:7px; font-weight:700; letter-spacing:.15em; }
+.signature-card-content h3 { margin:0; color:var(--forest); font:600 clamp(21px,2.1vw,27px)/1.05 var(--serif); letter-spacing:-.018em; overflow-wrap:anywhere; }
+.signature-card-telugu { margin:8px 0 0; color:var(--muted); font:500 12px/1.7 "Noto Sans Telugu",sans-serif; overflow-wrap:anywhere; }
+.signature-card-bottom { margin-top:auto; padding-top:13px; border-top:1px solid var(--line); display:flex; align-items:flex-end; justify-content:space-between; gap:12px; }
+.signature-card-details { display:flex; flex-direction:column; gap:5px; min-width:0; }
+.signature-food-type { color:var(--muted); font-size:7px; font-weight:700; letter-spacing:.1em; }
+.signature-card-category-te { color:var(--gold-text,var(--gold)); font:500 10px/1.5 "Noto Sans Telugu",sans-serif; }
+.signature-card-price strong { color:var(--red); font:600 23px/1 var(--serif); white-space:nowrap; }
+.signature-price-unlisted { color:var(--muted); font-size:8px; font-weight:600; letter-spacing:.06em; white-space:nowrap; }
+.specials-note { margin-top:17px; font-size:9px; line-height:1.8; color:var(--muted); }
+html[data-theme] .signature-editorial-card:hover { background:var(--forest-soft); }
+html[data-theme] .signature-card-content h3 { color:var(--forest); }
+html[data-theme] .signature-card-price strong { color:var(--red); }
+.signature-preview-editorial { min-height:230px; padding:17px 18px 14px; display:flex; flex-direction:column; border:1px solid var(--line); border-radius:2px; background:var(--paper); box-shadow:none; transition:border-color .2s ease,transform .2s ease,background .2s ease; }
+.signature-preview-editorial:hover { transform:translateY(-3px); border-color:var(--gold); box-shadow:none; }
+.signature-preview-topline { display:flex; justify-content:space-between; align-items:center; gap:8px; padding-bottom:12px; border-bottom:1px solid var(--line); color:var(--muted); font-size:7px; font-weight:700; letter-spacing:.13em; }
+.signature-preview-topline span:first-child { color:var(--gold); font:500 18px/1 var(--serif); }
+.signature-preview-copy { padding:22px 0 18px; }
+.signature-preview-kicker { margin:0 0 9px; color:var(--gold); font-size:7px; font-weight:700; letter-spacing:.14em; }
+.signature-preview-copy h3 { margin:0; color:var(--forest); font:600 clamp(21px,2vw,27px)/1.06 var(--serif); letter-spacing:-.02em; overflow-wrap:anywhere; }
+.signature-preview-copy p:not(.signature-preview-kicker) { margin:8px 0 0; color:var(--muted); font:500 11px/1.7 "Noto Sans Telugu",sans-serif; }
+.signature-preview-bottom { margin-top:auto; padding-top:12px; border-top:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; gap:8px; color:var(--muted); font-size:7px; font-weight:700; letter-spacing:.08em; }
+.signature-preview-bottom strong { color:var(--red); font:600 18px/1 var(--serif); white-space:nowrap; }
+@media(max-width:960px) { .specials-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 20px; } }
+@media(max-width:700px) {
+ .specials-editorial-hero { padding:39px 18px 34px; }
+ .specials-hero-inner { grid-template-columns:minmax(0,1fr) 76px; gap:13px; align-items:center; }
+ .specials-editorial-hero h1 { margin:18px 0 14px; font-size:clamp(47px,13vw,67px); line-height:.88; }
+ .specials-hero-copy .eyebrow { font-size:7px; letter-spacing:.12em; gap:7px; }
+ .editorial-rule { width:19px; }
+ .specials-hero-lead { font-size:11px; line-height:1.75; }
+ .specials-editorial-hero .specials-hero-te { font-size:11px; }
+ .specials-hero-index { min-height:145px; padding:10px 0 3px 11px; }
+ .index-overline { font-size:5px; letter-spacing:.08em; }
+ .specials-hero-index strong { font-size:49px; margin-top:10px; }
+ .index-caption { font-size:6px; margin-top:8px; }
+ .index-divider { margin:12px 0 8px; width:22px; }
+ .index-foot { font-size:5px; letter-spacing:.05em; }
+ .specials-section-heading { align-items:flex-start; flex-direction:column; gap:13px; padding-bottom:16px; margin-bottom:18px; }
+ .specials-section-heading h2 { font-size:34px; }
+ .specials-section-heading p:not(.eyebrow) { font-size:9px; }
+ .specials-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 14px; }
+ .signature-editorial-card { min-height:232px; padding:14px 0 13px; }
+ .signature-card-topline { gap:6px; padding-bottom:9px; }
+ .signature-index { font-size:16px; }
+ .signature-card-category { font-size:6px; letter-spacing:.08em; }
+ .signature-card-mark { font-size:10px; }
+ .signature-card-content { padding:16px 0 14px; }
+ .signature-card-kicker { font-size:6px; margin-bottom:8px; }
+ .signature-card-content h3 { font-size:clamp(17px,5vw,22px); line-height:1.08; }
+ .signature-card-telugu { font-size:9px; line-height:1.6; }
+ .signature-card-bottom { gap:6px; padding-top:10px; }
+ .signature-food-type { font-size:5px; letter-spacing:.04em; }
+ .signature-card-category-te { font-size:8px; }
+ .signature-card-price strong { font-size:18px; }
+ .signature-price-unlisted { font-size:6px; }
+ .signature-preview-editorial { min-height:205px; padding:13px 12px 12px; }
+ .signature-preview-copy { padding:17px 0 14px; }
+ .signature-preview-copy h3 { font-size:20px; }
+ .signature-preview-copy p:not(.signature-preview-kicker) { font-size:9px; }
+ .signature-preview-bottom { font-size:5px; letter-spacing:.04em; }
+ .signature-preview-bottom strong { font-size:16px; }
+}
+@media(max-width:370px) {
+ .specials-hero-inner { grid-template-columns:minmax(0,1fr) 62px; gap:8px; }
+ .specials-editorial-hero h1 { font-size:46px; }
+ .specials-hero-index { padding-left:8px; }
+ .index-overline { font-size:4.5px; }
+ .specials-grid { gap:0 10px; }
+ .signature-card-content h3 { font-size:17px; }
+ .signature-card-category { font-size:5px; }
+}

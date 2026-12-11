@@ -48,25 +48,21 @@
   function renderSignaturePreview() {
     const host = $("signaturePreview");
     if (!host) return;
-    const chosen = specialItems.slice(0, 15);
-    host.innerHTML = chosen.map((item) => {
+    const chosen = specialItems.slice(0, 3);
+    host.innerHTML = chosen.map((item, index) => {
       const id = "signature-" + slug(item.name);
-      const type = item.type === "veg" ? "VEG" : item.type === "nonveg" ? "NON-VEG" : "VEG / NON-VEG";
-      return `<a class="signature-card" href="specials.html#${id}">
-        <div class="signature-photo">
-          <img data-category-image="${escapeHtml(item.groupId)}" alt="${escapeHtml(item.name)}" loading="lazy">
-          <div class="photo-placeholder"><span>7S</span><small>7 SENSES SIGNATURE</small></div>
-          <span class="signature-ribbon">CHEF'S SPECIAL</span>
-        </div>
-        <div class="signature-copy">
-          <div class="signature-meta"><span>${type}</span><b>${item.price === "—" ? "PRICE ON ENQUIRY" : "₹" + escapeHtml(item.price)}</b></div>
+      const type = item.type === "veg" ? "VEGETARIAN" : item.type === "nonveg" ? "NON-VEGETARIAN" : "VEG / NON-VEG";
+      const price = item.price === "—" ? "NOT LISTED" : "₹" + escapeHtml(item.price);
+      return `<a class="signature-card signature-preview-editorial" href="specials.html#${id}">
+        <div class="signature-preview-topline"><span>${String(index + 1).padStart(2, "0")}</span><span>7 SENSES · SIGNATURE</span></div>
+        <div class="signature-preview-copy">
+          <p class="signature-preview-kicker">A HOUSE SIGNATURE</p>
           <h3 lang="en">${escapeHtml(item.name)}</h3>
           <p lang="te">${escapeHtml(item.telugu)}</p>
-          <span class="signature-link">DISCOVER THIS DISH ↗</span>
         </div>
+        <div class="signature-preview-bottom"><span>${type}</span><strong>${price}</strong></div>
       </a>`;
     }).join("");
-    host.querySelectorAll("[data-category-image]").forEach(bindPhoto);
   }
 
   function renderCategoryPreview() {
