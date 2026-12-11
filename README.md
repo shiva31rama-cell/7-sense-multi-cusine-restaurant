@@ -80,7 +80,7 @@ See [IMPLEMENTATION_AUDIT.md](IMPLEMENTATION_AUDIT.md) for the code-review findi
 
 ## Official restaurant logo
 
-- The only active brand image is `assets/7-senses-official-transparent.webp`, made from the official owner-supplied emblem with the white canvas removed and transparency retained.
+- The active brand image is the owner-uploaded original at `assets/senses-official-logo.png`. The website references this exact file; it is not redrawn or recoloured. CSS crops the square image into a circular display.
 - The same transparent asset is used for the favicon, headers, homepage, footer, review page and dish-detail sheet. No alternate invented wordmark or monogram is used.
 - The unwanted homepage tagline and its divider have been permanently removed from the page markup and shared styles.
 
@@ -94,3 +94,11 @@ See [IMPLEMENTATION_AUDIT.md](IMPLEMENTATION_AUDIT.md) for the code-review findi
 - Added narrow-screen sizing rules for 370px and 340px widths and explicit theme overrides so the emblem stays transparent and the HTML wordmark stays readable in Standard, Dark, Saffron and Ocean themes.
 - Verification performed: all eight JavaScript files pass syntax parsing; CSS braces balance; all four HTML pages reference the official emblem and the intended wordmark markup; obsolete logo asset references are absent from page HTML.
 - A live browser screenshot pass was not available during this repository update, so final visual verification on actual mobile and desktop browsers remains outstanding.
+
+
+## Owner-uploaded logo mapping
+
+- Official crest file: `assets/senses-official-logo.png`.
+- This exact uploaded PNG is referenced by the header, homepage hero, menu heading, signature dishes page, review page, footer and dish-detail popup.
+- The favicon now references the PNG file.
+- The uploaded artwork itself is not edited. CSS applies a circular crop for emblem placements; the separate `7 SENSES` wordmark and `MULTI CUISINE RESTAURANT` descriptor remain HTML text.
