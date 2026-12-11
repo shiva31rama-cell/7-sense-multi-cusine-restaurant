@@ -804,3 +804,61 @@ img{display:block;max-width:100%}
   .welcome-brand-lockup { animation:none; }
   .site-brand .brand-emblem { transition:none; }
 }
+
+
+/* Wordmark refinement based on the owner's latest sign reference:
+   equal-size 7 + SENSES on one line; compact descriptor aligned below. */
+.brand-name-lockup,
+.menu-brand-tag {
+  align-items:flex-start;
+  text-align:left;
+}
+.brand-name-lockup .brand-title,
+.menu-brand-tag .brand-title {
+  display:inline-flex;
+  align-items:baseline;
+  justify-content:flex-start;
+  gap:.16em;
+  margin:0;
+  padding:0;
+  white-space:nowrap;
+  font-family:var(--serif);
+  font-size:inherit;
+  font-weight:700;
+  line-height:1;
+  letter-spacing:.13em;
+}
+.brand-name-lockup .brand-seven,
+.menu-brand-tag .brand-seven {
+  color:#C28A36!important;
+  font:inherit;
+  letter-spacing:0;
+}
+.brand-name-lockup .brand-senses,
+.menu-brand-tag .brand-senses {
+  color:var(--forest)!important;
+  font:inherit;
+  letter-spacing:inherit;
+}
+.brand-name-lockup small,
+.menu-brand-tag small {
+  align-self:flex-start;
+  margin:0;
+  padding:0;
+  font-size:6.5px;
+  line-height:1.25;
+  font-weight:800;
+  letter-spacing:.12em;
+  white-space:nowrap;
+}
+@media(max-width:700px) {
+  .brand-name-lockup .brand-title { gap:.15em; }
+  .brand-name-lockup small { font-size:6px;letter-spacing:.095em; }
+}
+@media(max-width:370px) {
+  .brand-name-lockup .brand-title { gap:.14em; }
+  .brand-name-lockup small { font-size:5.2px;letter-spacing:.07em; }
+}
+@media(max-width:330px) {
+  .brand-name-lockup small { font-size:4.8px;letter-spacing:.055em; }
+}
