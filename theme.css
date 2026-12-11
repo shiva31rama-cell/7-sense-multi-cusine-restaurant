@@ -422,3 +422,35 @@ html[data-theme="dark"] .brand-emblem-footer,
 html[data-theme="dark"] .brand-emblem-hero,
 html[data-theme="dark"] .brand-emblem-invite,
 html[data-theme="dark"] .brand-emblem-review { background:transparent !important; }
+
+
+/* Final brand lockup overrides: transparent utensil emblem followed by real HTML type. */
+html[data-theme] .site-brand .brand-emblem-header {
+  display:block;width:43px;height:43px;max-width:none;max-height:none;
+  object-fit:contain;object-position:center;background:transparent!important;
+  border:0!important;border-radius:0!important;padding:0!important;
+  box-shadow:none!important;filter:none!important;
+}
+html[data-theme] .site-brand .brand-emblem-footer {
+  display:block;width:48px;height:48px;max-width:none;max-height:none;
+  object-fit:contain;background:transparent!important;border:0!important;
+  border-radius:0!important;padding:0!important;box-shadow:none!important;filter:none!important;
+}
+html[data-theme] .brand-name-lockup { overflow:visible; }
+html[data-theme] .brand-name-lockup strong { color:var(--forest)!important; }
+html[data-theme] .brand-name-lockup small { color:var(--gold-text)!important; }
+html[data-theme] .welcome-brand-lockup .brand-emblem-hero,
+html[data-theme] .footer-invite-brand .brand-emblem-invite,
+html[data-theme] .review-brand-lockup .brand-emblem-review {
+  object-fit:contain;background:transparent!important;border:0!important;
+  border-radius:0!important;padding:0!important;box-shadow:none!important;filter:none!important;
+}
+@media(max-width:700px) {
+ html[data-theme] .site-brand .brand-emblem-header { width:39px;height:39px; }
+}
+@media(max-width:370px) {
+ html[data-theme] .site-brand .brand-emblem-header { width:36px;height:36px; }
+}
+@media(max-width:340px) {
+ html[data-theme] .site-brand .brand-emblem-header { width:32px;height:32px; }
+}
